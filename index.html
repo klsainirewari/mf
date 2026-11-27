@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K.L. Saini Financial Services | ARN-254674 | Mutual Fund & Wealth Research Portal</title>
+    <meta name="description" content="K.L. Saini Financial Services (AMFI Registered Mutual Fund Distributor, ARN-254674, Rewari). Pure Category Mutual Fund Comparison, Free MF Central Service Desk, Stock Fundamental X-Ray, IPO Hub & Calculators.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif; background-color: #f8fafc; color: #0f172a; }
+        .gradient-navy { background: linear-gradient(135deg, #091526 0%, #172e6e 55%, #1d4ed8 100%); }
+        .tab-active { background-color: #1e3a8a; color: #ffffff; border-color: #1e3a8a; }
+        .cat-active { background-color: #0f172a; color: #ffffff; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.22); }
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Top Live Market & Bullion Ticker -->
+    <div class="bg-slate-950 text-white text-xs py-2 px-3 border-b border-slate-800 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex items-center justify-between gap-3 overflow-x-auto whitespace-nowrap">
+            <div class="flex items-center gap-2 shrink-0">
+                <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span class="font-bold text-amber-400 tracking-wide">INDIA MARKET</span>
+            </div>
+            <div class="flex items-center gap-6 text-slate-200 font-medium">
+                <span>NIFTY 50: <strong id="tk-nifty" class="text-white">--</strong></span>
+                <span>SENSEX: <strong id="tk-sensex" class="text-white">--</strong></span>
+                <span>MIDCAP 100: <strong id="tk-midcap" class="text-white">--</strong></span>
+                <span>SMALLCAP 100: <strong id="tk-smallcap" class="text-white">--</strong></span>
+                <span>GOLD (24K/10g): <strong id="tk-gold" class="text-amber-400">--</strong></span>
+                <span>SILVER (1kg): <strong id="tk-silver" class="text-slate-300">--</strong></span>
+            </div>
+            <span id="sync-badge" class="text-[11px] bg-slate-800 px-2.5 py-0.5 rounded text-emerald-300 shrink-0">Synced</span>
+        </div>
+    </div>
+
+    <!-- Corporate Header -->
+    <header class="bg-white border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 py-3.5 flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-xl gradient-navy flex items-center justify-center text-white font-extrabold text-lg shadow">KL</div>
+                <div>
+                    <h1 class="text-lg sm:text-xl font-extrabold text-slate-900 leading-tight">K.L. Saini Financial Services</h1>
+                    <p class="text-xs font-semibold text-blue-800">AMFI Registered Mutual Fund Distributor | <span class="bg-amber-100 text-amber-900 px-2 py-0.5 rounded font-bold">ARN-254674</span></p>
+                </div>
+            </div>
+            <nav class="hidden lg:flex items-center gap-5 text-xs font-bold text-slate-700">
+                <a href="#mf-compare" class="hover:text-blue-700">MF Comparison</a>
+                <a href="#service-desk" class="hover:text-blue-700">Free Service Desk</a>
+                <a href="#goal-buckets" class="hover:text-blue-700">Goal Buckets</a>
+                <a href="#stock-desk" class="hover:text-blue-700">Stock Fundamentals</a>
+                <a href="#ipo-hub" class="hover:text-blue-700">IPO Hub</a>
+                <a href="#calculators" class="hover:text-blue-700">Calculators</a>
+                <a href="#gyan-kosh" class="hover:text-blue-700">ज्ञानकोश</a>
+            </nav>
+            <a href="https://wa.me/917206770673?text=Namaste%20K.L.%20Saini%20ji,%20mujhe%20Mutual%20Fund%20SIP%20/%20Portfolio%20Review%20ke%20liye%20free%20consultation%20chahiye." target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow transition">
+                WhatsApp Consultation
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="gradient-navy text-white py-10 sm:py-14 px-4">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 space-y-4">
+                <span class="inline-block bg-white/10 border border-white/20 text-amber-300 text-xs font-bold px-3 py-1 rounded-full">100% Ad-Free Investor Portal • Rewari, Haryana</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold leading-tight">सही म्यूचुअल फंड चुनें, फ्री सर्विस टूल्स पाएं और अपने परिवार की वेल्थ बनाएं</h2>
+                <p class="text-slate-200 text-sm sm:text-base leading-relaxed">
+                    एक ही कॉर्पोरेट प्लेटफॉर्म पर पाएं: <strong>Pure Category Mutual Fund Comparison (1Y/3Y/5Y)</strong>, <strong>MF Central Free Service Desk (Nominee, Mobile/Email, KYC, CAS)</strong>, <strong>Stock Fundamental X-Ray</strong> और <strong>FD vs Mutual Fund Reality Check</strong>।
+                </p>
+                <div class="flex flex-wrap gap-3 pt-2">
+                    <a href="#mf-compare" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm px-5 py-3 rounded-xl shadow-lg transition">Compare Top Funds</a>
+                    <a href="#service-desk" class="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold text-sm px-5 py-3 rounded-xl transition">Free MF Service Desk</a>
+                </div>
+            </div>
+            <!-- Lead Box -->
+            <div class="lg:col-span-5 bg-white text-slate-900 rounded-2xl p-5 sm:p-6 shadow-2xl">
+                <h3 class="text-lg font-extrabold text-slate-900 mb-1">Book Free 1-on-1 Portfolio Call</h3>
+                <p class="text-xs text-slate-500 mb-4">बिना किसी फीस के अपनी SIP, Tax Saving (ELSS) या SWP पेंशन प्लानिंग शुरू करें</p>
+                <form onsubmit="sendHeroWhatsApp(event)" class="space-y-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">आपका नाम (Full Name)</label>
+                        <input type="text" id="lead-name" required placeholder="जैसे: राजेश शर्मा" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-700">
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">निवेश का उद्देश्य</label>
+                            <select id="lead-type" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm">
+                                <option value="Monthly SIP">Monthly SIP</option>
+                                <option value="Lumpsum Investment">Lumpsum</option>
+                                <option value="ELSS Tax Saving">ELSS Tax Saving</option>
+                                <option value="SWP Monthly Pension">SWP Pension</option>
+                                <option value="Free Portfolio X-Ray">Free Portfolio X-Ray</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">अनुमानित राशि (₹)</label>
+                            <input type="text" id="lead-amount" placeholder="जैसे: ₹5,000/माह" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm">
+                        </div>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-900 hover:bg-blue-800 text-white font-bold py-2.5 rounded-xl text-sm shadow transition">Send on WhatsApp (+91 72067 70673) →</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6-Card Live Index & Indian Bullion Snapshot -->
+    <section class="max-w-7xl mx-auto px-4 -mt-6 relative z-10">
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+            <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm">
+                <p class="text-[11px] font-bold text-slate-500 uppercase">NIFTY 50</p>
+                <p id="card-nifty-price" class="text-base sm:text-lg font-extrabold text-slate-900 mt-0.5">--</p>
+                <p id="card-nifty-chg" class="text-xs font-semibold text-slate-500 mt-0.5">--</p>
+            </div>
+            <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm">
+                <p class="text-[11px] font-bold text-slate-500 uppercase">BSE SENSEX</p>
+                <p id="card-sensex-price" class="text-base sm:text-lg font-extrabold text-slate-900 mt-0.5">--</p>
+                <p id="card-sensex-chg" class="text-xs font-semibold text-slate-500 mt-0.5">--</p>
+            </div>
+            <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm">
+                <p class="text-[11px] font-bold text-slate-500 uppercase">NIFTY MIDCAP 100</p>
+                <p id="card-midcap-price" class="text-base sm:text-lg font-extrabold text-slate-900 mt-0.5">--</p>
+                <p id="card-midcap-chg" class="text-xs font-semibold text-slate-500 mt-0.5">--</p>
+            </div>
+            <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm">
+                <p class="text-[11px] font-bold text-slate-500 uppercase">NIFTY SMALLCAP 100</p>
+                <p id="card-smallcap-price" class="text-base sm:text-lg font-extrabold text-slate-900 mt-0.5">--</p>
+                <p id="card-smallcap-chg" class="text-xs font-semibold text-slate-500 mt-0.5">--</p>
+            </div>
+            <div class="bg-amber-50 p-3.5 rounded-xl border border-amber-200 shadow-sm">
+                <p class="text-[11px] font-bold text-amber-900 uppercase">GOLD (24K / 10g)</p>
+                <p id="card-gold-price" class="text-base sm:text-lg font-extrabold text-slate-900 mt-0.5">--</p>
+                <p id="card-gold-chg" class="text-xs font-semibold text-amber-800 mt-0.5">India Bullion Parity</p>
+            </div>
+            <div class="bg-slate-100 p-3.5 rounded-xl border border-slate-300 shadow-sm">
+                <p class="text-[11px] font-bold text-slate-700 uppercase">SILVER (1 kg)</p>
+                <p id="card-silver-price" class="text-base sm:text-lg font-extrabold text-slate-900 mt-0.5">--</p>
+                <p id="card-silver-chg" class="text-xs font-semibold text-slate-600 mt-0.5">India Bullion Parity</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 1: Pure Category Mutual Fund Comparison (Verified AMFI API + Auto Nippon Small Cap Resolver) -->
+    <section id="mf-compare" class="max-w-7xl mx-auto px-4 py-12">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+            <div>
+                <span class="text-xs font-extrabold uppercase tracking-wider text-blue-800 bg-blue-100 px-2.5 py-1 rounded">100% Live Official AMFI NAV Feed</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Pure Category Mutual Fund Comparison</h2>
+                <p class="text-sm text-slate-600 mt-1">एक ही कैटेगरी के 6 अलग-अलग टॉप AMCs के फंड्स की लाइव 1Y, 3Y और 5Y CAGR तुलना (हेडर पर क्लिक करके रैंकिंग बदलें)</p>
+            </div>
+            <span class="text-xs font-bold text-slate-700 bg-slate-200 px-3 py-1.5 rounded-lg">Plan: Regular Plan - Growth</span>
+        </div>
+
+        <div class="flex flex-wrap gap-2 mb-5">
+            <button onclick="loadCategoryComparison('smallcap', this)" class="cat-btn cat-active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-slate-300 transition">Small Cap Funds</button>
+            <button onclick="loadCategoryComparison('midcap', this)" class="cat-btn bg-white text-slate-700 hover:bg-slate-100 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-slate-300 transition">Mid Cap Funds</button>
+            <button onclick="loadCategoryComparison('largecap', this)" class="cat-btn bg-white text-slate-700 hover:bg-slate-100 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-slate-300 transition">Large Cap Funds</button>
+            <button onclick="loadCategoryComparison('flexicap', this)" class="cat-btn bg-white text-slate-700 hover:bg-slate-100 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-slate-300 transition">Flexi Cap Funds</button>
+            <button onclick="loadCategoryComparison('gold', this)" class="cat-btn bg-white text-slate-700 hover:bg-slate-100 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-slate-300 transition">Gold & Silver Funds</button>
+            <button onclick="loadCategoryComparison('energy', this)" class="cat-btn bg-white text-slate-700 hover:bg-slate-100 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-slate-300 transition">Energy & Infra Funds</button>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-slate-100 text-slate-700 text-xs uppercase border-b border-slate-200">
+                            <th class="py-3.5 px-4 font-extrabold">Scheme Name (Pure Category)</th>
+                            <th class="py-3.5 px-3 font-extrabold text-right">Latest NAV (₹)</th>
+                            <th onclick="sortMfTable('r1')" class="py-3.5 px-3 font-extrabold text-right cursor-pointer hover:text-blue-700">1Y Return ⇅</th>
+                            <th onclick="sortMfTable('r3')" class="py-3.5 px-3 font-extrabold text-right cursor-pointer hover:text-blue-700">3Y CAGR ⇅</th>
+                            <th onclick="sortMfTable('r5')" class="py-3.5 px-3 font-extrabold text-right cursor-pointer hover:text-blue-700">5Y CAGR ⇅</th>
+                            <th class="py-3.5 px-4 font-extrabold text-center">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="mf-comparison-body" class="divide-y divide-slate-100 text-sm">
+                        <tr><td colspan="6" class="py-8 text-center text-slate-500 font-medium">AMFI सर्वर से लाइव रिटर्न लोड हो रहे हैं...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="bg-slate-50 px-4 py-2.5 text-[11px] text-slate-500 flex flex-wrap justify-between gap-2 border-t border-slate-200">
+                <span>*Historical CAGR computed live from official AMFI NAV records. Mutual Fund investments are subject to market risks.</span>
+                <span class="font-bold text-slate-700">Source: AMFI Open API</span>
+            </div>
+        </div>
+
+        <!-- 10,000+ Live Scheme Search & Chart -->
+        <div class="mt-6 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+            <h3 class="text-base sm:text-lg font-extrabold text-slate-900">10,000+ Live AMFI Scheme NAV & Growth Chart Search</h3>
+            <div class="flex flex-col sm:flex-row gap-3 mt-3">
+                <input type="text" id="amfi-search-input" placeholder="किसी भी स्कीम का नाम लिखें (जैसे: Nippon India Small Cap, Parag Parikh Flexi Cap, SBI Contra)..." class="flex-1 border border-slate-300 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-800">
+                <button onclick="searchAmfiSchemes()" class="bg-blue-900 hover:bg-blue-800 text-white font-bold px-6 py-2.5 rounded-xl text-sm transition">Search Scheme</button>
+            </div>
+            <div id="amfi-search-results" class="mt-3 max-h-48 overflow-y-auto divide-y divide-slate-100 hidden border border-slate-200 rounded-xl"></div>
+            <div id="amfi-scheme-detail" class="mt-4 hidden grid md:grid-cols-12 gap-6 items-center bg-slate-50 p-4 rounded-xl border border-slate-200">
+                <div class="md:col-span-5 space-y-2">
+                    <span class="text-[11px] font-bold bg-blue-100 text-blue-800 px-2 py-0.5 rounded" id="detail-fund-house">AMC</span>
+                    <h4 id="detail-scheme-name" class="text-base font-extrabold text-slate-900">Scheme Name</h4>
+                    <div class="grid grid-cols-2 gap-2 pt-1">
+                        <div class="bg-white p-2.5 rounded-lg border border-slate-200">
+                            <p class="text-[11px] text-slate-500">Latest NAV</p>
+                            <p id="detail-nav" class="text-lg font-extrabold text-emerald-700">₹0.00</p>
+                            <p id="detail-nav-date" class="text-[10px] text-slate-400">Date</p>
+                        </div>
+                        <div class="bg-white p-2.5 rounded-lg border border-slate-200">
+                            <p class="text-[11px] text-slate-500">1Y / 3Y Return</p>
+                            <p id="detail-cagr" class="text-sm font-extrabold text-blue-900">-- / --</p>
+                            <p class="text-[10px] text-slate-400">Point-to-Point CAGR</p>
+                        </div>
+                    </div>
+                    <a id="detail-wa-btn" href="#" target="_blank" class="inline-block w-full text-center bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs py-2.5 rounded-lg mt-2">इस फंड में SIP शुरू करने के लिए बात करें →</a>
+                </div>
+                <div class="md:col-span-7"><canvas id="amfiNavChart" height="145"></canvas></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: 100% Free Investor Self-Service Desk (MF Central + CAMS + KFintech) -->
+    <section id="service-desk" class="bg-blue-950 text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-7">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-amber-400 bg-amber-400/10 border border-amber-400/30 px-2.5 py-1 rounded">100% Free Official Self-Service Gateways</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold mt-2">Investor Self-Service Center (MF Central, CAMS & KFintech)</h2>
+                <p class="text-sm text-blue-200 mt-1">जिन कामों के लिए बाहर ₹500–₹1,000 शुल्क लिया जाता है, वे सभी सर्विस सीधे ऑफिशियल रजिस्ट्रार पोर्टल से 1-क्लिक में निःशुल्क करें</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <a href="https://app.mfcentral.com/investor/signin" target="_blank" class="bg-white/10 hover:bg-white/15 border border-white/15 p-5 rounded-2xl transition group">
+                    <span class="text-[11px] font-bold bg-amber-400 text-slate-950 px-2 py-0.5 rounded">MF CENTRAL</span>
+                    <h3 class="text-base font-extrabold mt-2.5 group-hover:text-amber-300">Nominee Update / Opt-Out ↗</h3>
+                    <p class="text-xs text-blue-100 mt-1.5">अपने सभी म्यूचुअल फंड फोलियो में एक साथ नॉमिनी जोड़ें या अपडेट करें।</p>
+                </a>
+
+                <a href="https://app.mfcentral.com/investor/signin" target="_blank" class="bg-white/10 hover:bg-white/15 border border-white/15 p-5 rounded-2xl transition group">
+                    <span class="text-[11px] font-bold bg-amber-400 text-slate-950 px-2 py-0.5 rounded">MF CENTRAL</span>
+                    <h3 class="text-base font-extrabold mt-2.5 group-hover:text-amber-300">Mobile & Email ID Update ↗</h3>
+                    <p class="text-xs text-blue-100 mt-1.5">पुराने फोलियो में अपना नया मोबाइल नंबर और ईमेल आईडी ऑनलाइन बदलें।</p>
+                </a>
+
+                <a href="https://app.mfcentral.com/investor/signin" target="_blank" class="bg-white/10 hover:bg-white/15 border border-white/15 p-5 rounded-2xl transition group">
+                    <span class="text-[11px] font-bold bg-amber-400 text-slate-950 px-2 py-0.5 rounded">MF CENTRAL</span>
+                    <h3 class="text-base font-extrabold mt-2.5 group-hover:text-amber-300">Bank Account Change ↗</h3>
+                    <p class="text-xs text-blue-100 mt-1.5">नया बैंक खाता जोड़ें या प्राइमरी बैंक मैंडेट अपडेट करें।</p>
+                </a>
+
+                <a href="https://www.cvlkra.com/" target="_blank" class="bg-white/10 hover:bg-white/15 border border-white/15 p-5 rounded-2xl transition group">
+                    <span class="text-[11px] font-bold bg-emerald-400 text-slate-950 px-2 py-0.5 rounded">CVL KRA KYC</span>
+                    <h3 class="text-base font-extrabold mt-2.5 group-hover:text-emerald-300">Check PAN KYC Status ↗</h3>
+                    <p class="text-xs text-blue-100 mt-1.5">10 सेकंड में जांचें कि आपका KYC Validated है या Re-KYC की ज़रूरत है।</p>
+                </a>
+
+                <a href="https://www.camsonline.com/Investors/Statements/Consolidated-Account-Statement" target="_blank" class="bg-white/10 hover:bg-white/15 border border-white/15 p-5 rounded-2xl transition group">
+                    <span class="text-[11px] font-bold bg-sky-400 text-slate-950 px-2 py-0.5 rounded">CAMS + KFINTECH</span>
+                    <h3 class="text-base font-extrabold mt-2.5 group-hover:text-sky-300">Download CAS PDF Report ↗</h3>
+                    <p class="text-xs text-blue-100 mt-1.5">सभी कंपनियों के पुराने और नए म्यूचुअल फंड्स की एक ही PDF स्टेटमेंट मंगाएं।</p>
+                </a>
+
+                <a href="https://mfs.kfintech.com/investor/General/ConsolidatedAccountStatement" target="_blank" class="bg-white/10 hover:bg-white/15 border border-white/15 p-5 rounded-2xl transition group">
+                    <span class="text-[11px] font-bold bg-sky-400 text-slate-950 px-2 py-0.5 rounded">KFINTECH</span>
+                    <h3 class="text-base font-extrabold mt-2.5 group-hover:text-sky-300">KFintech Portfolio Statement ↗</h3>
+                    <p class="text-xs text-blue-100 mt-1.5">Nippon, Axis, Mirae, Quant आदि फंड्स की इंस्टेंट स्टेटमेंट निकालें।</p>
+                </a>
+
+                <a href="https://app.mfcentral.com/investor/signin" target="_blank" class="bg-white/10 hover:bg-white/15 border border-white/15 p-5 rounded-2xl transition group">
+                    <span class="text-[11px] font-bold bg-amber-400 text-slate-950 px-2 py-0.5 rounded">UNCLAIMED</span>
+                    <h3 class="text-base font-extrabold mt-2.5 group-hover:text-amber-300">Unclaimed Dividend Check ↗</h3>
+                    <p class="text-xs text-blue-100 mt-1.5">बरसों से पड़े हुए भूले-बिसरे डिविडेंड या रिडेम्पशन पैसे की जांच करें।</p>
+                </a>
+
+                <a href="https://wa.me/917206770673?text=Namaste%20K.L.%20Saini%20ji,%20mujhe%20apne%20Mutual%20Fund%20me%20Nominee%20/%20KYC%20/%20CAS%20Review%20me%20help%20chahiye." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 p-5 rounded-2xl shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold bg-white text-emerald-900 px-2 py-0.5 rounded">FREE SUPPORT</span>
+                        <h3 class="text-base font-extrabold mt-2.5">Need Help? Free Assistance</h3>
+                        <p class="text-xs text-emerald-50 mt-1.5">अगर ऑनलाइन अपडेट में कोई दिक्कत आए, तो K.L. Saini से निःशुल्क मदद लें।</p>
+                    </div>
+                    <span class="text-xs font-extrabold mt-3">WhatsApp Help Desk →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: AMC-Style Ready-Made Goal Buckets -->
+    <section id="goal-buckets" class="max-w-7xl mx-auto px-4 py-12">
+        <div class="mb-6">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-blue-800 bg-blue-100 px-2.5 py-1 rounded">Goal-Based Wealth Solutions</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Ready-Made Financial Goal Buckets</h2>
+            <p class="text-sm text-slate-600 mt-1">अपने लक्ष्य को चुनें और जानें कि सही प्लानिंग से आप कितनी आसानी से वहां पहुंच सकते हैं</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-extrabold text-amber-700 bg-amber-100 px-2.5 py-1 rounded">GOAL 01</span>
+                    <h3 class="text-lg font-extrabold text-slate-900 mt-3">₹1 Crore Club</h3>
+                    <p class="text-xs text-slate-600 mt-2">₹15,000/माह की SIP या ₹10,000 Step-Up SIP से 12–15 साल में ₹1 करोड़+ कॉर्पस का रोडमैप।</p>
+                </div>
+                <a href="https://wa.me/917206770673?text=Namaste%20K.L.%20Saini%20ji,%20mujhe%201%20Crore%20Club%20SIP%20Roadmap%20chahiye." target="_blank" class="mt-4 block text-center bg-slate-900 hover:bg-blue-900 text-white text-xs font-bold py-2.5 rounded-xl">Get ₹1 Cr Plan →</a>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-extrabold text-emerald-700 bg-emerald-100 px-2.5 py-1 rounded">GOAL 02</span>
+                    <h3 class="text-lg font-extrabold text-slate-900 mt-3">Tax Bachao (ELSS)</h3>
+                    <p class="text-xs text-slate-600 mt-2">धारा 80C में ₹1.50 लाख निवेश पर ₹46,800 तक टैक्स बचत—सिर्फ 3 साल लॉक-इन के साथ।</p>
+                </div>
+                <a href="https://wa.me/917206770673?text=Namaste%20K.L.%20Saini%20ji,%20mujhe%20ELSS%20Tax%20Saving%20Fund%20me%20invest%20karna%20hai." target="_blank" class="mt-4 block text-center bg-slate-900 hover:bg-blue-900 text-white text-xs font-bold py-2.5 rounded-xl">Save Tax Now →</a>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-extrabold text-blue-700 bg-blue-100 px-2.5 py-1 rounded">GOAL 03</span>
+                    <h3 class="text-lg font-extrabold text-slate-900 mt-3">Monthly Pension (SWP)</h3>
+                    <p class="text-xs text-slate-600 mt-2">एकमुश्त जमा राशि से हर महीने फिक्स्ड मासिक इनकम और टैक्स-कुशल निकासी योजना।</p>
+                </div>
+                <a href="https://wa.me/917206770673?text=Namaste%20K.L.%20Saini%20ji,%20mujhe%20SWP%20Monthly%20Pension%20plan%20samajhna%20hai." target="_blank" class="mt-4 block text-center bg-slate-900 hover:bg-blue-900 text-white text-xs font-bold py-2.5 rounded-xl">Start SWP Plan →</a>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-extrabold text-purple-700 bg-purple-100 px-2.5 py-1 rounded">GOAL 04</span>
+                    <h3 class="text-lg font-extrabold text-slate-900 mt-3">Child Education & Shadi</h3>
+                    <p class="text-xs text-slate-600 mt-2">बच्चों की उच्च शिक्षा और शादी के बड़े खर्चों के लिए 10–18 साल का चाइल्ड फ्यूचर फंड।</p>
+                </div>
+                <a href="https://wa.me/917206770673?text=Namaste%20K.L.%20Saini%20ji,%20mujhe%20Child%20Education%20/%20Marriage%20SIP%20plan%20karna%20hai." target="_blank" class="mt-4 block text-center bg-slate-900 hover:bg-blue-900 text-white text-xs font-bold py-2.5 rounded-xl">Plan Child Future →</a>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-extrabold text-rose-700 bg-rose-100 px-2.5 py-1 rounded">GOAL 05</span>
+                    <h3 class="text-lg font-extrabold text-slate-900 mt-3">Emergency Liquid Fund</h3>
+                    <p class="text-xs text-slate-600 mt-2">सेविंग अकाउंट से बेहतर रिटर्न और 24 घंटे में बैंक खाते में निकासी की सुविधा।</p>
+                </div>
+                <a href="https://wa.me/917206770673?text=Namaste%20K.L.%20Saini%20ji,%20mujhe%20Emergency%20Liquid%20Fund%20ki%20jankari%20chahiye." target="_blank" class="mt-4 block text-center bg-slate-900 hover:bg-blue-900 text-white text-xs font-bold py-2.5 rounded-xl">Create Safety Net →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: Server-Synced Indian Stock Fundamental X-Ray & Screener -->
+    <section id="stock-desk" class="bg-slate-900 text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-amber-400 bg-amber-400/10 border border-amber-400/30 px-2.5 py-1 rounded">Zero-Block Fundamental Research Desk</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold mt-2">Indian Stock Fundamental X-Ray & Screener</h2>
+                    <p class="text-sm text-slate-300 mt-1">P/E Ratio, ROE %, Debt-to-Equity, Market Cap (₹ Cr), Book Value, Dividend Yield और 52-Week High/Low रेंज</p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="filterStocks('all')" class="bg-slate-800 hover:bg-slate-700 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-600">All Stocks</button>
+                    <button onclick="filterStocks('zerodebt')" class="bg-emerald-900/60 hover:bg-emerald-800 text-emerald-200 text-xs font-bold px-3 py-1.5 rounded-lg border border-emerald-700">Low Debt & High ROE</button>
+                    <button onclick="filterStocks('value')" class="bg-blue-900/60 hover:bg-blue-800 text-blue-200 text-xs font-bold px-3 py-1.5 rounded-lg border border-blue-700">P/E Below 30</button>
+                </div>
+            </div>
+
+            <!-- Search & Selector -->
+            <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5 space-y-6">
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <input type="text" id="stock-search-box" oninput="searchLocalStock()" placeholder="कंपनी का नाम या सिंबल लिखें (जैसे: RELIANCE, CDSL, CAMS, PIIND, SOMANYCERA, CERA, ENGINERSIN, HDFCBANK)..." class="flex-1 bg-slate-950 border border-slate-600 rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-amber-400">
+                </div>
+
+                <!-- Selected Stock Fundamental Card -->
+                <div class="grid lg:grid-cols-12 gap-6 items-center bg-slate-950 border border-slate-700 rounded-xl p-5">
+                    <div class="lg:col-span-7 space-y-4">
+                        <div class="flex flex-wrap items-start justify-between gap-2">
+                            <div>
+                                <span id="stk-sector" class="text-[11px] font-bold bg-blue-900 text-blue-200 px-2.5 py-0.5 rounded">SECTOR</span>
+                                <h3 id="stk-title" class="text-xl font-extrabold text-white mt-1">Reliance Industries Ltd. (RELIANCE)</h3>
+                            </div>
+                            <div class="text-right">
+                                <p id="stk-price" class="text-2xl font-extrabold text-amber-400">₹--</p>
+                                <p id="stk-chg" class="text-xs font-bold text-slate-400">--</p>
+                            </div>
+                        </div>
+
+                        <!-- 8 Fundamental Ratios Grid -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Market Cap</p><p id="f-mcap" class="text-sm font-extrabold text-white mt-0.5">--</p></div>
+                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Stock P/E</p><p id="f-pe" class="text-sm font-extrabold text-amber-300 mt-0.5">--</p></div>
+                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">ROE %</p><p id="f-roe" class="text-sm font-extrabold text-emerald-400 mt-0.5">--</p></div>
+                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Debt / Equity</p><p id="f-de" class="text-sm font-extrabold text-sky-300 mt-0.5">--</p></div>
+                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Price / Book</p><p id="f-pb" class="text-sm font-bold text-white mt-0.5">--</p></div>
+                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">EPS (TTM)</p><p id="f-eps" class="text-sm font-bold text-white mt-0.5">--</p></div>
+                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Div. Yield</p><p id="f-div" class="text-sm font-bold text-white mt-0.5">--</p></div>
+                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">52W High / Low</p><p id="f-52w" class="text-xs font-bold text-slate-200 mt-1">--</p></div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-2.5">
+                            <a id="lnk-screener" href="https://www.screener.in/company/RELIANCE/" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-4 py-2 rounded-lg">Full Balance Sheet on Screener ↗</a>
+                            <a id="lnk-gfin" href="https://www.google.com/finance/quote/RELIANCE:NSE" target="_blank" class="bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold px-4 py-2 rounded-lg">Open Google Finance ↗</a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 bg-slate-900 p-3.5 rounded-xl border border-slate-800">
+                        <p class="text-xs font-bold text-slate-400 mb-2">1-Year Price Trajectory</p>
+                        <canvas id="stockChart" height="165"></canvas>
+                    </div>
+                </div>
+
+                <!-- Screener Watchlist Table -->
+                <div class="overflow-x-auto bg-slate-950 rounded-xl border border-slate-700">
+                    <table class="w-full text-left text-xs">
+                        <thead class="bg-slate-800 text-slate-300 uppercase">
+                            <tr>
+                                <th class="py-3 px-4">Company</th>
+                                <th class="py-3 px-3 text-right">Price (₹)</th>
+                                <th class="py-3 px-3 text-right">MCap (Cr)</th>
+                                <th class="py-3 px-3 text-right">P/E</th>
+                                <th class="py-3 px-3 text-right">ROE %</th>
+                                <th class="py-3 px-3 text-right">Debt/Eq</th>
+                                <th class="py-3 px-4 text-center">Inspect</th>
+                            </tr>
+                        </thead>
+                        <tbody id="screener-table-body" class="divide-y divide-slate-800"></tbody>
+                    </table>
+                </div>
+                <p class="text-[11px] text-slate-400">*Educational Reference Only: K.L. Saini Financial Services (ARN-254674) is an AMFI Registered Mutual Fund Distributor and does not provide stock buy/sell recommendations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: FD vs Mutual Fund (Tax + Inflation Reality) & Overlap Checker -->
+    <section id="calculators" class="max-w-7xl mx-auto px-4 py-12 space-y-8">
+        <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-blue-800 bg-blue-100 px-2.5 py-1 rounded">Reality Check & Wealth Planners</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">FD vs Mutual Fund (Tax + Inflation) & SIP/SWP Calculators</h2>
+        </div>
+
+        <!-- FD vs MF Reality Simulator -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <h3 class="text-lg font-extrabold text-slate-900 mb-1">Bank FD vs Equity Mutual Fund (6% महंगाई और टैक्स के बाद असली वैल्यू)</h3>
+            <p class="text-xs text-slate-500 mb-4">देखें कि 7% बैंक FD पर इनकम टैक्स और 6% महंगाई कटने के बाद आपका पैसा असल में कितना बढ़ता है बनाम 12% म्यूचुअल फंड</p>
+            <div class="grid md:grid-cols-4 gap-4 items-end">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">एकमुश्त निवेश (₹)</label>
+                    <input type="number" id="fd-amt" value="500000" oninput="calcFdVsMf()" class="w-full border border-slate-300 rounded-xl px-3 py-2 text-sm font-bold">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">अवधि (वर्ष)</label>
+                    <input type="number" id="fd-yrs" value="10" min="1" max="30" oninput="calcFdVsMf()" class="w-full border border-slate-300 rounded-xl px-3 py-2 text-sm font-bold">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">आपका Income Tax Slab</label>
+                    <select id="fd-tax" onchange="calcFdVsMf()" class="w-full border border-slate-300 rounded-xl px-3 py-2 text-sm font-bold">
+                        <option value="0.30" selected>30% Tax Slab</option>
+                        <option value="0.20">20% Tax Slab</option>
+                        <option value="0.10">10% Tax Slab</option>
+                        <option value="0.00">0% (No Tax)</option>
+                    </select>
+                </div>
+                <div class="bg-amber-50 border border-amber-200 p-3 rounded-xl text-center">
+                    <p class="text-[11px] font-bold text-amber-900">अतिरिक्त वेल्थ लाभ (MF में)</p>
+                    <p id="fd-diff-gain" class="text-lg font-extrabold text-emerald-700">₹0</p>
+                </div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-4 mt-4">
+                <div class="bg-rose-50/70 border border-rose-200 p-4 rounded-xl">
+                    <p class="text-xs font-bold text-rose-900">Bank FD (7% ब्याज − टैक्स − 6% महंगाई)</p>
+                    <p id="fd-post-tax" class="text-lg font-extrabold text-slate-900 mt-1">₹0</p>
+                    <p id="fd-real-val" class="text-xs text-rose-700 font-semibold mt-0.5">महंगाई के बाद असली क्रय शक्ति: ₹0</p>
+                </div>
+                <div class="bg-emerald-50/70 border border-emerald-200 p-4 rounded-xl">
+                    <p class="text-xs font-bold text-emerald-900">Equity Mutual Fund (12% अनुमानित CAGR − LTCG टैक्स)</p>
+                    <p id="mf-post-tax" class="text-lg font-extrabold text-emerald-800 mt-1">₹0</p>
+                    <p id="mf-real-val" class="text-xs text-emerald-700 font-semibold mt-0.5">महंगाई के बाद असली क्रय शक्ति: ₹0</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SIP & SWP Calculators Grid -->
+        <div class="grid lg:grid-cols-2 gap-6">
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+                <h3 class="text-lg font-extrabold text-blue-900">SIP & Annual Step-Up Calculator</h3>
+                <div>
+                    <div class="flex justify-between text-xs font-bold mb-1"><span>मासिक SIP राशि:</span><span id="lbl-sip-amt" class="text-blue-800">₹10,000</span></div>
+                    <input type="range" id="inp-sip-amt" min="1000" max="100000" step="1000" value="10000" oninput="calcSip()" class="w-full accent-blue-900">
+                </div>
+                <div>
+                    <div class="flex justify-between text-xs font-bold mb-1"><span>सालाना Step-Up (%):</span><span id="lbl-sip-step" class="text-blue-800">10%</span></div>
+                    <input type="range" id="inp-sip-step" min="0" max="25" step="1" value="10" oninput="calcSip()" class="w-full accent-blue-900">
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <div class="flex justify-between text-xs font-bold mb-1"><span>अवधि (वर्ष):</span><span id="lbl-sip-yrs" class="text-blue-800">15 Yrs</span></div>
+                        <input type="range" id="inp-sip-yrs" min="3" max="30" step="1" value="15" oninput="calcSip()" class="w-full accent-blue-900">
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-xs font-bold mb-1"><span>अनुमानित रिटर्न:</span><span id="lbl-sip-rate" class="text-blue-800">12%</span></div>
+                        <input type="range" id="inp-sip-rate" min="8" max="18" step="0.5" value="12" oninput="calcSip()" class="w-full accent-blue-900">
+                    </div>
+                </div>
+                <div class="grid grid-cols-3 gap-2 bg-slate-50 p-3.5 rounded-xl border border-slate-200 text-center">
+                    <div><p class="text-[11px] text-slate-500">कुल निवेश</p><p id="res-sip-inv" class="text-sm font-extrabold text-slate-900">₹0</p></div>
+                    <div><p class="text-[11px] text-slate-500">अनुमानित लाभ</p><p id="res-sip-gain" class="text-sm font-extrabold text-emerald-700">₹0</p></div>
+                    <div><p class="text-[11px] text-slate-500">कुल वैल्यू</p><p id="res-sip-tot" class="text-base font-extrabold text-blue-900">₹0</p></div>
+                </div>
+                <a id="wa-sip-btn" href="#" target="_blank" class="block w-full text-center bg-blue-900 hover:bg-blue-800 text-white font-bold text-xs py-3 rounded-xl">इस SIP प्लान पर K.L. Saini से बात करें →</a>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+                <h3 class="text-lg font-extrabold text-emerald-900">SWP (Monthly Pension) Calculator</h3>
+                <div>
+                    <div class="flex justify-between text-xs font-bold mb-1"><span>एकमुश्त जमा राशि (Corpus):</span><span id="lbl-swp-corp" class="text-emerald-800">₹25,00,000</span></div>
+                    <input type="range" id="inp-swp-corp" min="500000" max="20000000" step="100000" value="2500000" oninput="calcSwp()" class="w-full accent-emerald-700">
+                </div>
+                <div>
+                    <div class="flex justify-between text-xs font-bold mb-1"><span>हर महीने पेंशन (Withdrawal):</span><span id="lbl-swp-wd" class="text-emerald-800">₹18,000</span></div>
+                    <input type="range" id="inp-swp-wd" min="5000" max="150000" step="1000" value="18000" oninput="calcSwp()" class="w-full accent-emerald-700">
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <div class="flex justify-between text-xs font-bold mb-1"><span>अवधि (वर्ष):</span><span id="lbl-swp-yrs" class="text-emerald-800">15 Yrs</span></div>
+                        <input type="range" id="inp-swp-yrs" min="5" max="30" step="1" value="15" oninput="calcSwp()" class="w-full accent-emerald-700">
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-xs font-bold mb-1"><span>अनुमानित रिटर्न:</span><span id="lbl-swp-rate" class="text-emerald-800">10%</span></div>
+                        <input type="range" id="inp-swp-rate" min="6" max="15" step="0.5" value="10" oninput="calcSwp()" class="w-full accent-emerald-700">
+                    </div>
+                </div>
+                <div class="grid grid-cols-3 gap-2 bg-emerald-50/70 p-3.5 rounded-xl border border-emerald-200 text-center">
+                    <div><p class="text-[11px] text-slate-600">जमा राशि</p><p id="res-swp-inv" class="text-sm font-extrabold text-slate-900">₹0</p></div>
+                    <div><p class="text-[11px] text-slate-600">कुल पेंशन मिली</p><p id="res-swp-wd" class="text-sm font-extrabold text-emerald-700">₹0</p></div>
+                    <div><p class="text-[11px] text-slate-600">अंत में शेष बैलेंस</p><p id="res-swp-bal" class="text-base font-extrabold text-blue-900">₹0</p></div>
+                </div>
+                <a id="wa-swp-btn" href="#" target="_blank" class="block w-full text-center bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs py-3 rounded-xl">इस SWP पेंशन प्लान की जानकारी लें →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: Official IPO & Allotment Hub + Mutual Fund Gyan Kosh -->
+    <section id="ipo-hub" class="bg-slate-100 border-y border-slate-200 py-12 px-4">
+        <div class="max-w-7xl mx-auto space-y-10">
+            <div>
+                <h2 class="text-2xl font-extrabold text-slate-900">Official Live IPO Board & Allotment Status Portals</h2>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
+                    <a href="https://www.nseindia.com/market-data/all-upcoming-issues-ipo" target="_blank" class="bg-white p-4 rounded-xl border border-slate-200 hover:border-blue-700 shadow-sm">
+                        <span class="text-[10px] font-extrabold bg-blue-100 text-blue-900 px-2 py-0.5 rounded">NSE LIVE</span>
+                        <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">NSE Current & Upcoming Mainboard IPOs ↗</h3>
+                    </a>
+                    <a href="https://ipostatus.kfintech.com/" target="_blank" class="bg-white p-4 rounded-xl border border-slate-200 hover:border-emerald-600 shadow-sm">
+                        <span class="text-[10px] font-extrabold bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded">REGISTRAR</span>
+                        <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">KFinTech IPO Allotment Status ↗</h3>
+                    </a>
+                    <a href="https://in.mpms.mufg.com/Initial_Offer/public-issues.html" target="_blank" class="bg-white p-4 rounded-xl border border-slate-200 hover:border-emerald-600 shadow-sm">
+                        <span class="text-[10px] font-extrabold bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded">REGISTRAR</span>
+                        <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">MUFG Intime (Link Intime) Allotment ↗</h3>
+                    </a>
+                    <a href="https://ipo.bigshareonline.com/IPO_Status.html" target="_blank" class="bg-white p-4 rounded-xl border border-slate-200 hover:border-emerald-600 shadow-sm">
+                        <span class="text-[10px] font-extrabold bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded">REGISTRAR</span>
+                        <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">Bigshare Services IPO Allotment ↗</h3>
+                    </a>
+                    <a href="https://www.purvashare.com/investor-service/ipo-query" target="_blank" class="bg-white p-4 rounded-xl border border-slate-200 hover:border-emerald-600 shadow-sm">
+                        <span class="text-[10px] font-extrabold bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded">REGISTRAR</span>
+                        <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">Purva Sharegistry IPO Query ↗</h3>
+                    </a>
+                    <a href="https://www.bseindia.com/publicissue.html" target="_blank" class="bg-white p-4 rounded-xl border border-slate-200 hover:border-blue-700 shadow-sm">
+                        <span class="text-[10px] font-extrabold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">BSE LIVE</span>
+                        <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">BSE Public Issue & Subscription Board ↗</h3>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Gyan Kosh -->
+            <div id="gyan-kosh" class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                <h2 class="text-2xl font-extrabold text-slate-900 mb-4">म्यूचुअल फंड ज्ञानकोश & निवेशकों की 7 बड़ी गलतियां</h2>
+                <div class="grid md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                    <div class="bg-blue-50 p-4 rounded-xl border border-blue-200">
+                        <h4 class="font-extrabold text-blue-950">1. ELSS (80C Tax Saving) vs FD vs PPF</h4>
+                        <p class="text-slate-700 mt-1">ELSS में सिर्फ <strong>3 साल का लॉक-इन</strong> होता है (FD में 5 साल, PPF में 15 साल) और सालाना ₹1.50 लाख निवेश पर टैक्स छूट मिलती है।</p>
+                    </div>
+                    <div class="bg-amber-50 p-4 rounded-xl border border-amber-200">
+                        <h4 class="font-extrabold text-amber-950">2. 15 × 15 × 15 नियम व Rule of 72</h4>
+                        <p class="text-slate-700 mt-1">₹15,000/माह × 15 साल × 15% अनुमानित रिटर्न = लगभग <strong>₹1.01 करोड़</strong>। और 72 ÷ रिटर्न दर = पैसा दोगुना होने के वर्ष।</p>
+                    </div>
+                    <div class="bg-emerald-50 p-4 rounded-xl border border-emerald-200">
+                        <h4 class="font-extrabold text-emerald-950">3. बाज़ार गिरने पर SIP बंद न करें</h4>
+                        <p class="text-slate-700 mt-1">गिरावट में उसी SIP से ज़्यादा यूनिट्स मिलती हैं (Rupee Cost Averaging), जो रिकवरी में असली मुनाफा बनाती हैं।</p>
+                    </div>
+                    <div class="bg-rose-50 p-4 rounded-xl border border-rose-200">
+                        <h4 class="font-extrabold text-rose-950">4. बहुत ज़्यादा ओवरलैपिंग फंड्स न रखें</h4>
+                        <p class="text-slate-700 mt-1">10–12 फंड्स खरीदने के बजाय 4–5 सही कैटेगरी के फंड्स रखें और हर साल पोर्टफोलियो रिव्यू करवाएं।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-300 pt-10 pb-8 px-4">
+        <div class="max-w-7xl mx-auto space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800 pb-6">
+                <div>
+                    <h4 class="text-lg font-extrabold text-white">K.L. Saini Financial Services</h4>
+                    <p class="text-xs text-amber-400 font-bold mt-0.5">AMFI Registered Mutual Fund Distributor | ARN-254674</p>
+                    <p class="text-xs text-slate-400 mt-1">Rewari, Haryana | Mobile & WhatsApp: <a href="tel:+917206770673" class="text-white font-bold">+91 72067 70673</a></p>
+                </div>
+                <div class="flex gap-3">
+                    <a href="https://wa.me/917206770673" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-4 py-2.5 rounded-lg">WhatsApp Now</a>
+                    <a href="tel:+917206770673" class="bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold px-4 py-2.5 rounded-lg">Call Now</a>
+                </div>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+                <strong>Disclaimer:</strong> Mutual Fund investments are subject to market risks, read all scheme related documents carefully. Past performance is not an indicator of future returns. K.L. Saini (ARN-254674) is an AMFI Registered Mutual Fund Distributor earning trail commission from AMCs on regular plans. Stock fundamental figures and calculators are strictly for educational and investor awareness purposes.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // --- 1. Pure Category Mutual Fund Engine with Auto-Resolver for Nippon Small Cap ---
+        const MF_CATEGORIES = {
+            smallcap: [
+                { code: 118778, searchFallback: "Nippon India Small Cap Fund - Growth Plan", name: "Nippon India Small Cap Fund - Growth", amc: "Nippon India" },
+                { code: 125494, name: "SBI Small Cap Fund - Regular Plan - Growth", amc: "SBI Mutual Fund" },
+                { code: 100177, name: "Quant Small Cap Fund - Growth", amc: "Quant Mutual Fund" },
+                { code: 147944, name: "Bandhan Small Cap Fund - Regular - Growth", amc: "Bandhan MF" },
+                { code: 125350, name: "Axis Small Cap Fund - Regular Plan - Growth", amc: "Axis Mutual Fund" },
+                { code: 130502, name: "Kotak Small Cap Fund - Regular Plan - Growth", amc: "Kotak Mahindra" }
+            ],
+            midcap: [
+                { code: 127039, name: "Motilal Oswal Midcap Fund - Regular - Growth", amc: "Motilal Oswal" },
+                { code: 105758, name: "HDFC Mid-Cap Opportunities Fund - Growth", amc: "HDFC Mutual Fund" },
+                { code: 104481, name: "Kotak Emerging Equity Fund - Regular - Growth", amc: "Kotak Mahindra" },
+                { code: 100377, name: "Nippon India Growth Fund - Growth", amc: "Nippon India" },
+                { code: 140225, name: "Edelweiss Mid Cap Fund - Regular - Growth", amc: "Edelweiss MF" },
+                { code: 102000, name: "SBI Magnum Midcap Fund - Regular - Growth", amc: "SBI Mutual Fund" }
+            ],
+            largecap: [
+                { code: 108466, name: "ICICI Prudential Bluechip Fund - Growth", amc: "ICICI Prudential" },
+                { code: 106235, name: "Nippon India Large Cap Fund - Growth", amc: "Nippon India" },
+                { code: 103504, name: "SBI Bluechip Fund - Regular Plan - Growth", amc: "SBI Mutual Fund" },
+                { code: 102001, name: "HDFC Top 100 Fund - Regular Plan - Growth", amc: "HDFC Mutual Fund" },
+                { code: 113177, name: "Canara Robeco Bluechip Equity Fund - Growth", amc: "Canara Robeco" },
+                { code: 107578, name: "Mirae Asset Large Cap Fund - Regular - Growth", amc: "Mirae Asset" }
+            ],
+            flexicap: [
+                { code: 122640, name: "Parag Parikh Flexi Cap Fund - Regular - Growth", amc: "PPFAS Mutual Fund" },
+                { code: 101762, name: "HDFC Flexi Cap Fund - Regular Plan - Growth", amc: "HDFC Mutual Fund" },
+                { code: 109445, name: "JM Flexicap Fund - Regular Plan - Growth", amc: "JM Financial" },
+                { code: 101065, name: "Quant Flexi Cap Fund - Growth", amc: "Quant Mutual Fund" },
+                { code: 112090, name: "Kotak Flexicap Fund - Regular Plan - Growth", amc: "Kotak Mahindra" },
+                { code: 100520, name: "Franklin India Flexi Cap Fund - Growth", amc: "Franklin Templeton" }
+            ],
+            gold: [
+                { code: 115433, name: "SBI Gold Fund - Regular Plan - Growth", amc: "SBI Mutual Fund" },
+                { code: 116174, name: "HDFC Gold Fund - Regular Plan - Growth", amc: "HDFC Mutual Fund" },
+                { code: 114732, name: "Nippon India Gold Savings Fund - Growth", amc: "Nippon India" },
+                { code: 115998, name: "ICICI Prudential Regular Gold Savings - Growth", amc: "ICICI Prudential" },
+                { code: 114984, name: "Kotak Gold Fund - Regular Plan - Growth", amc: "Kotak Mahindra" },
+                { code: 116141, name: "Axis Gold Fund - Regular Plan - Growth", amc: "Axis Mutual Fund" }
+            ],
+            energy: [
+                { code: 152427, name: "ICICI Prudential Energy Opportunities - Growth", amc: "ICICI Prudential" },
+                { code: 152468, name: "SBI Energy Opportunities Fund - Growth", amc: "SBI Mutual Fund" },
+                { code: 102875, name: "Nippon India Power & Infra Fund - Growth", amc: "Nippon India" },
+                { code: 135800, name: "Tata Resources & Energy Fund - Regular - Growth", amc: "Tata Mutual Fund" },
+                { code: 108595, name: "DSP Natural Resources & New Energy - Growth", amc: "DSP Mutual Fund" },
+                { code: 100183, name: "Quant Infrastructure Fund - Growth", amc: "Quant Mutual Fund" }
+            ]
+        };
+
+        let currentMfRows = [];
+        let mfSortAsc = false;
+        let amfiChartInstance = null;
+        let stockChartInstance = null;
+        let allStocksData = [];
+
+        function parseAmfiDate(dStr) {
+            const [dd, mm, yyyy] = dStr.split('-').map(Number);
+            return new Date(yyyy, mm - 1, dd);
+        }
+
+        function findNavYearsAgo(data, years) {
+            if (!data || !data.length) return null;
+            const latestDate = parseAmfiDate(data[0].date);
+            const targetTime = latestDate.getTime() - years * 365.25 * 24 * 3600 * 1000;
+            for (let i = 0; i < data.length; i++) {
+                if (parseAmfiDate(data[i].date).getTime() <= targetTime) return parseFloat(data[i].nav);
+            }
+            return null;
+        }
+
+        function calcCagr(latestNav, oldNav, years) {
+            if (!latestNav || !oldNav || oldNav <= 0) return null;
+            return (Math.pow(latestNav / oldNav, 1 / years) - 1) * 100;
+        }
+
+        async function fetchSchemeWithFallback(item) {
+            let res = await fetch(`https://api.mfapi.in/mf/${item.code}`);
+            let json = await res.json();
+            if ((!json.data || !json.data.length) && item.searchFallback) {
+                const sRes = await fetch(`https://api.mfapi.in/mf/search?q=${encodeURIComponent(item.searchFallback)}`);
+                const sList = await sRes.json();
+                const match = sList.find(x => !x.schemeName.toLowerCase().includes('direct') && !x.schemeName.toLowerCase().includes('idcw'));
+                if (match) {
+                    res = await fetch(`https://api.mfapi.in/mf/${match.schemeCode}`);
+                    json = await res.json();
+                }
+            }
+            return json.data || [];
+        }
+
+        async function loadCategoryComparison(catKey, btnEl) {
+            if (btnEl) {
+                document.querySelectorAll('.cat-btn').forEach(b => {
+                    b.classList.remove('cat-active');
+                    b.classList.add('bg-white', 'text-slate-700');
+                });
+                btnEl.classList.add('cat-active');
+                btnEl.classList.remove('bg-white', 'text-slate-700');
+            }
+            const tbody = document.getElementById('mf-comparison-body');
+            tbody.innerHTML = '<tr><td colspan="6" class="py-8 text-center text-slate-500 font-medium">AMFI सर्वर से शुद्ध कैटेगरी रिटर्न लोड हो रहे हैं...</td></tr>';
+
+            const list = MF_CATEGORIES[catKey] || [];
+            currentMfRows = await Promise.all(list.map(async (item) => {
+                try {
+                    const data = await fetchSchemeWithFallback(item);
+                    const latestNav = data.length ? parseFloat(data[0].nav) : null;
+                    const navDate = data.length ? data[0].date : '';
+                    const r1 = calcCagr(latestNav, findNavYearsAgo(data, 1), 1);
+                    const r3 = calcCagr(latestNav, findNavYearsAgo(data, 3), 3);
+                    const r5 = calcCagr(latestNav, findNavYearsAgo(data, 5), 5);
+                    return { ...item, latestNav, navDate, r1, r3, r5 };
+                } catch (e) {
+                    return { ...item, latestNav: null, navDate: '', r1: null, r3: null, r5: null };
+                }
+            }));
+            renderMfTable();
+        }
+
+        function renderMfTable() {
+            const tbody = document.getElementById('mf-comparison-body');
+            tbody.innerHTML = currentMfRows.map(row => {
+                const fmt = (v) => v !== null && !isNaN(v)
+                    ? `<span class="${v >= 0 ? 'text-emerald-700' : 'text-rose-600'} font-extrabold">${v.toFixed(2)}%</span>`
+                    : `<span class="text-slate-400 text-xs">N/A</span>`;
+                const navStr = row.latestNav ? `₹${row.latestNav.toFixed(2)}<div class="text-[10px] text-slate-400">${row.navDate}</div>` : '--';
+                const waText = encodeURIComponent(`Namaste K.L. Saini ji, mujhe "${row.name}" me SIP / Lumpsum invest karna hai.`);
+                return `
+                    <tr class="hover:bg-blue-50/40 transition">
+                        <td class="py-3.5 px-4"><div class="font-bold text-slate-900">${row.name}</div><div class="text-[11px] text-slate-500">${row.amc}</div></td>
+                        <td class="py-3.5 px-3 text-right font-bold text-slate-800">${navStr}</td>
+                        <td class="py-3.5 px-3 text-right">${fmt(row.r1)}</td>
+                        <td class="py-3.5 px-3 text-right">${fmt(row.r3)}</td>
+                        <td class="py-3.5 px-3 text-right">${fmt(row.r5)}</td>
+                        <td class="py-3.5 px-4 text-center"><a href="https://wa.me/917206770673?text=${waText}" target="_blank" class="inline-block bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg">Start SIP</a></td>
+                    </tr>`;
+            }).join('');
+        }
+
+        function sortMfTable(key) {
+            mfSortAsc = !mfSortAsc;
+            currentMfRows.sort((a, b) => {
+                const va = a[key] !== null ? a[key] : -999;
+                const vb = b[key] !== null ? b[key] : -999;
+                return mfSortAsc ? va - vb : vb - va;
+            });
+            renderMfTable();
+        }
+
+        // --- 2. AMFI Live Search ---
+        async function searchAmfiSchemes() {
+            const q = document.getElementById('amfi-search-input').value.trim();
+            const box = document.getElementById('amfi-search-results');
+            if (q.length < 3) return;
+            box.classList.remove('hidden');
+            box.innerHTML = '<div class="p-3 text-xs text-slate-500">Searching AMFI database...</div>';
+            const res = await fetch(`https://api.mfapi.in/mf/search?q=${encodeURIComponent(q)}`);
+            const list = await res.json();
+            const reg = list.filter(x => !x.schemeName.toLowerCase().includes('direct')).slice(0, 12);
+            const show = reg.length ? reg : list.slice(0, 12);
+            box.innerHTML = show.map(s => `
+                <button onclick="selectAmfiScheme(${s.schemeCode})" class="w-full text-left px-4 py-2.5 text-xs hover:bg-blue-50 font-semibold text-slate-800 flex justify-between items-center">
+                    <span>${s.schemeName}</span><span class="text-blue-700 font-bold ml-2">View NAV →</span>
+                </button>`).join('');
+        }
+
+        async function selectAmfiScheme(code) {
+            document.getElementById('amfi-search-results').classList.add('hidden');
+            document.getElementById('amfi-scheme-detail').classList.remove('hidden');
+            const res = await fetch(`https://api.mfapi.in/mf/${code}`);
+            const json = await res.json();
+            const meta = json.meta || {};
+            const data = json.data || [];
+            const latest = parseFloat(data[0].nav);
+            const r1 = calcCagr(latest, findNavYearsAgo(data, 1), 1);
+            const r3 = calcCagr(latest, findNavYearsAgo(data, 3), 3);
+
+            document.getElementById('detail-fund-house').textContent = meta.fund_house || 'AMFI';
+            document.getElementById('detail-scheme-name').textContent = meta.scheme_name || 'Scheme';
+            document.getElementById('detail-nav').textContent = `₹${latest.toFixed(2)}`;
+            document.getElementById('detail-nav-date').textContent = `As on ${data[0].date}`;
+            document.getElementById('detail-cagr').textContent = `${r1 ? r1.toFixed(1) + '%' : 'N/A'} / ${r3 ? r3.toFixed(1) + '%' : 'N/A'}`;
+            document.getElementById('detail-wa-btn').href = `https://wa.me/917206770673?text=${encodeURIComponent('Namaste K.L. Saini ji, mujhe ' + (meta.scheme_name || '') + ' ke baare me jankari chahiye.')}`;
+
+            const slice = data.slice(0, 250).reverse();
+            const ctx = document.getElementById('amfiNavChart').getContext('2d');
+            if (amfiChartInstance) amfiChartInstance.destroy();
+            amfiChartInstance = new Chart(ctx, {
+                type: 'line',
+                data: { labels: slice.map(d => d.date), datasets: [{ data: slice.map(d => parseFloat(d.nav)), borderColor: '#1e3a8a', backgroundColor: 'rgba(30,58,138,0.08)', fill: true, tension: 0.25, pointRadius: 0 }] },
+                options: { responsive: true, plugins: { legend: { display: false } }, scales: { x: { display: false } } }
+            });
+        }
+
+        // --- 3. Load Server-Synced Market & Stock Fundamentals (market_data.json) ---
+        async function loadMarketJson() {
+            try {
+                const res = await fetch(`market_data.json?t=${Date.now()}`);
+                const data = await res.json();
+                document.getElementById('sync-badge').textContent = data.updatedAtIST || 'Live Sync';
+
+                const idx = data.indices;
+                function setIdx(obj, tkId, pId, cId, isCurrency = false) {
+                    if (!obj) return;
+                    const sign = (obj.pct || 0) >= 0 ? '+' : '';
+                    const fmt = (isCurrency ? '₹' : '') + Number(obj.price).toLocaleString('en-IN', { maximumFractionDigits: 2 });
+                    if (document.getElementById(tkId)) document.getElementById(tkId).textContent = `${fmt} (${sign}${obj.pct}%)`;
+                    if (document.getElementById(pId)) document.getElementById(pId).textContent = fmt;
+                    if (document.getElementById(cId)) {
+                        document.getElementById(cId).textContent = `${sign}${obj.pct}%`;
+                        document.getElementById(cId).className = `text-xs font-bold mt-0.5 ${(obj.pct || 0) >= 0 ? 'text-emerald-600' : 'text-rose-600'}`;
+                    }
+                }
+                setIdx(idx.nifty, 'tk-nifty', 'card-nifty-price', 'card-nifty-chg');
+                setIdx(idx.sensex, 'tk-sensex', 'card-sensex-price', 'card-sensex-chg');
+                setIdx(idx.midcap, 'tk-midcap', 'card-midcap-price', 'card-midcap-chg');
+                setIdx(idx.smallcap, 'tk-smallcap', 'card-smallcap-price', 'card-smallcap-chg');
+                setIdx(idx.gold10g, 'tk-gold', 'card-gold-price', 'card-gold-chg', true);
+                setIdx(idx.silver1kg, 'tk-silver', 'card-silver-price', 'card-silver-chg', true);
+
+                allStocksData = data.stocks || [];
+                if (allStocksData.length) {
+                    selectStock(allStocksData[0]);
+                    renderScreenerTable(allStocksData);
+                }
+            } catch (e) {
+                console.error("Failed to load market_data.json", e);
+            }
+        }
+
+        function selectStock(stk) {
+            document.getElementById('stk-sector').textContent = stk.sector || 'NSE';
+            document.getElementById('stk-title').textContent = `${stk.name} (${stk.symbol})`;
+            document.getElementById('stk-price').textContent = `₹${Number(stk.price).toLocaleString('en-IN', { maximumFractionDigits: 2 })}`;
+            const sign = stk.pct >= 0 ? '+' : '';
+            const chgEl = document.getElementById('stk-chg');
+            chgEl.textContent = `${sign}${stk.change} (${sign}${stk.pct}%)`;
+            chgEl.className = `text-xs font-bold ${stk.pct >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
+
+            document.getElementById('f-mcap').textContent = stk.mcapCr ? `₹${Number(stk.mcapCr).toLocaleString('en-IN')} Cr` : 'N/A';
+            document.getElementById('f-pe').textContent = stk.pe ?? 'N/A';
+            document.getElementById('f-roe').textContent = stk.roe !== null ? `${stk.roe}%` : 'N/A';
+            document.getElementById('f-de').textContent = stk.de !== null ? stk.de : 'N/A';
+            document.getElementById('f-pb').textContent = stk.pb ?? 'N/A';
+            document.getElementById('f-eps').textContent = stk.eps ? `₹${stk.eps}` : 'N/A';
+            document.getElementById('f-div').textContent = stk.divYield !== null ? `${stk.divYield}%` : '0%';
+            document.getElementById('f-52w').textContent = `₹${stk.high52} / ₹${stk.low52}`;
+
+            document.getElementById('lnk-screener').href = `https://www.screener.in/company/${stk.symbol}/`;
+            document.getElementById('lnk-gfin').href = `https://www.google.com/finance/quote/${stk.symbol}:NSE`;
+
+            const ctx = document.getElementById('stockChart').getContext('2d');
+            if (stockChartInstance) stockChartInstance.destroy();
+            stockChartInstance = new Chart(ctx, {
+                type: 'line',
+                data: { labels: stk.chartLabels || [], datasets: [{ data: stk.chartPrices || [], borderColor: '#f59e0b', backgroundColor: 'rgba(245,158,11,0.12)', fill: true, tension: 0.25, pointRadius: 2 }] },
+                options: { responsive: true, plugins: { legend: { display: false } }, scales: { x: { ticks: { color: '#94a3b8' } }, y: { ticks: { color: '#94a3b8' }, grid: { color: 'rgba(148,163,184,0.1)' } } } }
+            });
+        }
+
+        function renderScreenerTable(list) {
+            const tbody = document.getElementById('screener-table-body');
+            tbody.innerHTML = list.map((s, idx) => `
+                <tr class="hover:bg-slate-900/90 transition">
+                    <td class="py-3 px-4"><div class="font-bold text-white">${s.symbol}</div><div class="text-[11px] text-slate-400">${s.name}</div></td>
+                    <td class="py-3 px-3 text-right font-bold text-amber-300">₹${s.price}</td>
+                    <td class="py-3 px-3 text-right text-slate-300">${s.mcapCr ? Number(s.mcapCr).toLocaleString('en-IN') : '--'}</td>
+                    <td class="py-3 px-3 text-right text-slate-200">${s.pe ?? '--'}</td>
+                    <td class="py-3 px-3 text-right font-bold text-emerald-400">${s.roe !== null ? s.roe + '%' : '--'}</td>
+                    <td class="py-3 px-3 text-right text-sky-300">${s.de !== null ? s.de : '--'}</td>
+                    <td class="py-3 px-4 text-center"><button onclick="inspectBySymbol('${s.symbol}')" class="bg-blue-600 hover:bg-blue-500 text-white font-bold px-2.5 py-1 rounded">X-Ray</button></td>
+                </tr>`).join('');
+        }
+
+        function inspectBySymbol(sym) {
+            const found = allStocksData.find(x => x.symbol === sym);
+            if (found) {
+                selectStock(found);
+                document.getElementById('stock-desk').scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        function searchLocalStock() {
+            const q = document.getElementById('stock-search-box').value.trim().toLowerCase();
+            const filtered = allStocksData.filter(s => s.symbol.toLowerCase().includes(q) || s.name.toLowerCase().includes(q) || s.sector.toLowerCase().includes(q));
+            renderScreenerTable(filtered);
+            if (filtered.length === 1) selectStock(filtered[0]);
+        }
+
+        function filterStocks(mode) {
+            if (mode === 'zerodebt') {
+                renderScreenerTable(allStocksData.filter(s => (s.de !== null && s.de <= 0.25) && (s.roe !== null && s.roe >= 15)));
+            } else if (mode === 'value') {
+                renderScreenerTable(allStocksData.filter(s => s.pe !== null && s.pe <= 30));
+            } else {
+                renderScreenerTable(allStocksData);
+            }
+        }
+
+        // --- 4. Calculators (FD vs MF, SIP, SWP) ---
+        function formatINR(num) {
+            if (num >= 10000000) return '₹' + (num / 10000000).toFixed(2) + ' Cr';
+            if (num >= 100000) return '₹' + (num / 100000).toFixed(2) + ' L';
+            return '₹' + Math.round(num).toLocaleString('en-IN');
+        }
+
+        function calcFdVsMf() {
+            const p = parseFloat(document.getElementById('fd-amt').value) || 0;
+            const yrs = parseInt(document.getElementById('fd-yrs').value) || 1;
+            const tax = parseFloat(document.getElementById('fd-tax').value) || 0;
+            const inf = 0.06;
+
+            const netFdRate = 0.07 * (1 - tax);
+            const fdPostTax = p * Math.pow(1 + netFdRate, yrs);
+            const fdReal = fdPostTax / Math.pow(1 + inf, yrs);
+
+            const mfGross = p * Math.pow(1.12, yrs);
+            const gain = Math.max(0, mfGross - p - 125000);
+            const mfPostTax = mfGross - gain * 0.125;
+            const mfReal = mfPostTax / Math.pow(1 + inf, yrs);
+
+            document.getElementById('fd-post-tax').textContent = formatINR(fdPostTax);
+            document.getElementById('fd-real-val').textContent = `6% महंगाई के बाद असली क्रय शक्ति: ${formatINR(fdReal)}`;
+            document.getElementById('mf-post-tax').textContent = formatINR(mfPostTax);
+            document.getElementById('mf-real-val').textContent = `6% महंगाई के बाद असली क्रय शक्ति: ${formatINR(mfReal)}`;
+            document.getElementById('fd-diff-gain').textContent = '+' + formatINR(Math.max(0, mfPostTax - fdPostTax));
+        }
+
+        function calcSip() {
+            const p = parseFloat(document.getElementById('inp-sip-amt').value);
+            const step = parseFloat(document.getElementById('inp-sip-step').value) / 100;
+            const yrs = parseInt(document.getElementById('inp-sip-yrs').value);
+            const rate = parseFloat(document.getElementById('inp-sip-rate').value) / 100;
+            const mRate = rate / 12;
+
+            document.getElementById('lbl-sip-amt').textContent = '₹' + p.toLocaleString('en-IN');
+            document.getElementById('lbl-sip-step').textContent = (step * 100).toFixed(0) + '%';
+            document.getElementById('lbl-sip-yrs').textContent = yrs + ' Yrs';
+            document.getElementById('lbl-sip-rate').textContent = (rate * 100).toFixed(1) + '%';
+
+            let totalInv = 0, corpus = 0, currSip = p;
+            for (let y = 1; y <= yrs; y++) {
+                for (let m = 1; m <= 12; m++) {
+                    totalInv += currSip;
+                    corpus = (corpus + currSip) * (1 + mRate);
+                }
+                currSip *= (1 + step);
+            }
+            document.getElementById('res-sip-inv').textContent = formatINR(totalInv);
+            document.getElementById('res-sip-gain').textContent = formatINR(corpus - totalInv);
+            document.getElementById('res-sip-tot').textContent = formatINR(corpus);
+            const msg = `Namaste K.L. Saini ji, SIP Calculation: ₹${p.toLocaleString('en-IN')}/mo, Step-Up ${(step*100).toFixed(0)}%, ${yrs} Yrs -> Expected ${formatINR(corpus)}.`;
+            document.getElementById('wa-sip-btn').href = `https://wa.me/917206770673?text=${encodeURIComponent(msg)}`;
+        }
+
+        function calcSwp() {
+            const corp = parseFloat(document.getElementById('inp-swp-corp').value);
+            const wd = parseFloat(document.getElementById('inp-swp-wd').value);
+            const yrs = parseInt(document.getElementById('inp-swp-yrs').value);
+            const rate = parseFloat(document.getElementById('inp-swp-rate').value) / 100;
+            const mRate = rate / 12;
+
+            document.getElementById('lbl-swp-corp').textContent = formatINR(corp);
+            document.getElementById('lbl-swp-wd').textContent = '₹' + wd.toLocaleString('en-IN');
+            document.getElementById('lbl-swp-yrs').textContent = yrs + ' Yrs';
+            document.getElementById('lbl-swp-rate').textContent = (rate * 100).toFixed(1) + '%';
+
+            let bal = corp, totalWd = 0;
+            for (let m = 1; m <= yrs * 12; m++) {
+                bal = bal * (1 + mRate) - wd;
+                if (bal < 0) { bal = 0; break; }
+                totalWd += wd;
+            }
+            document.getElementById('res-swp-inv').textContent = formatINR(corp);
+            document.getElementById('res-swp-wd').textContent = formatINR(totalWd);
+            document.getElementById('res-swp-bal').textContent = formatINR(bal);
+            const msg = `Namaste K.L. Saini ji, SWP Monthly Pension Plan: Corpus ${formatINR(corp)}, Monthly ₹${wd.toLocaleString('en-IN')} for ${yrs} Yrs.`;
+            document.getElementById('wa-swp-btn').href = `https://wa.me/917206770673?text=${encodeURIComponent(msg)}`;
+        }
+
+        function sendHeroWhatsApp(e) {
+            e.preventDefault();
+            const name = document.getElementById('lead-name').value.trim();
+            const type = document.getElementById('lead-type').value;
+            const amt = document.getElementById('lead-amount').value.trim() || 'Not specified';
+            const msg = `Namaste K.L. Saini ji, mera naam ${name} hai. Mujhe "${type}" (${amt}) ke liye consultation chahiye.`;
+            window.open(`https://wa.me/917206770673?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            loadMarketJson();
+            loadCategoryComparison('smallcap');
+            calcFdVsMf();
+            calcSip();
+            calcSwp();
+        });
+    </script>
+</body>
+</html>
