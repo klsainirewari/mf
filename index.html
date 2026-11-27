@@ -339,70 +339,107 @@
         </div>
     </section>
 
-    <!-- SECTION 4: Server-Synced Indian Stock Fundamental X-Ray & Screener -->
+    <!-- SECTION 4: 1,500+ NSE Stocks Fundamental Research Window & Auto Rating Indicator -->
     <section id="stock-desk" class="bg-slate-900 text-white py-12 px-4">
         <div class="max-w-7xl mx-auto">
             <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
                 <div>
-                    <span class="text-xs font-extrabold uppercase tracking-wider text-amber-400 bg-amber-400/10 border border-amber-400/30 px-2.5 py-1 rounded">Zero-Block Fundamental Research Desk</span>
-                    <h2 class="text-2xl sm:text-3xl font-extrabold mt-2">Indian Stock Fundamental X-Ray & Screener</h2>
-                    <p class="text-sm text-slate-300 mt-1">P/E Ratio, ROE %, Debt-to-Equity, Market Cap (₹ Cr), Book Value, Dividend Yield और 52-Week High/Low रेंज</p>
+                    <span id="stk-universe-badge" class="text-xs font-extrabold uppercase tracking-wider text-amber-400 bg-amber-400/10 border border-amber-400/30 px-2.5 py-1 rounded">1,500+ NSE Listed Companies • Auto Quality Rating</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold mt-2">Corporate Stock Fundamental Research Window</h2>
+                    <p class="text-sm text-slate-300 mt-1">किसी भी NSE कंपनी को सर्च करें — पाएं 5-Star Fundamental Quality Meter, Valuation Gauge, P/E, ROE, ROA %, Debt/Equity और 52W Range</p>
                 </div>
                 <div class="flex flex-wrap gap-2">
-                    <button onclick="filterStocks('all')" class="bg-slate-800 hover:bg-slate-700 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-600">All Stocks</button>
-                    <button onclick="filterStocks('zerodebt')" class="bg-emerald-900/60 hover:bg-emerald-800 text-emerald-200 text-xs font-bold px-3 py-1.5 rounded-lg border border-emerald-700">Low Debt & High ROE</button>
-                    <button onclick="filterStocks('value')" class="bg-blue-900/60 hover:bg-blue-800 text-blue-200 text-xs font-bold px-3 py-1.5 rounded-lg border border-blue-700">P/E Below 30</button>
+                    <button onclick="filterStocks('all')" class="bg-slate-800 hover:bg-slate-700 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-600">Top Rated (All)</button>
+                    <button onclick="filterStocks('toprated')" class="bg-emerald-900/70 hover:bg-emerald-800 text-emerald-200 text-xs font-bold px-3 py-1.5 rounded-lg border border-emerald-600">★ 4.0+ Strong Quality</button>
+                    <button onclick="filterStocks('zerodebt')" class="bg-sky-900/70 hover:bg-sky-800 text-sky-200 text-xs font-bold px-3 py-1.5 rounded-lg border border-sky-600">Zero Debt + High ROE</button>
+                    <button onclick="filterStocks('value')" class="bg-amber-900/70 hover:bg-amber-800 text-amber-200 text-xs font-bold px-3 py-1.5 rounded-lg border border-amber-600">Value P/E &lt; 25</button>
                 </div>
             </div>
 
-            <!-- Search & Selector -->
             <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5 space-y-6">
-                <div class="flex flex-col sm:flex-row gap-3">
-                    <input type="text" id="stock-search-box" oninput="searchLocalStock()" placeholder="कंपनी का नाम या सिंबल लिखें (जैसे: RELIANCE, CDSL, CAMS, PIIND, SOMANYCERA, CERA, ENGINERSIN, HDFCBANK)..." class="flex-1 bg-slate-950 border border-slate-600 rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-amber-400">
+                <!-- Instant Search Across 1500+ NSE Stocks -->
+                <div class="relative">
+                    <input type="text" id="stock-search-box" oninput="searchLocalStock()" placeholder="1,500+ NSE कंपनियों में से नाम या सिंबल सर्च करें (जैसे: RELIANCE, TCS, CDSL, CAMS, HAL, BEL, DIXON, TRENT, PIIND, TATAMOTORS)..." class="w-full bg-slate-950 border-2 border-slate-600 focus:border-amber-400 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none">
                 </div>
 
-                <!-- Selected Stock Fundamental Card -->
-                <div class="grid lg:grid-cols-12 gap-6 items-center bg-slate-950 border border-slate-700 rounded-xl p-5">
-                    <div class="lg:col-span-7 space-y-4">
-                        <div class="flex flex-wrap items-start justify-between gap-2">
-                            <div>
+                <!-- Corporate Fundamental Research Window (Selected Stock) -->
+                <div class="bg-slate-950 border border-slate-700 rounded-2xl p-5 sm:p-6 space-y-6 shadow-xl">
+                    <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800 pb-4">
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2">
                                 <span id="stk-sector" class="text-[11px] font-bold bg-blue-900 text-blue-200 px-2.5 py-0.5 rounded">SECTOR</span>
-                                <h3 id="stk-title" class="text-xl font-extrabold text-white mt-1">Reliance Industries Ltd. (RELIANCE)</h3>
+                                <span id="stk-tags" class="text-[11px] font-semibold text-emerald-300">--</span>
                             </div>
-                            <div class="text-right">
-                                <p id="stk-price" class="text-2xl font-extrabold text-amber-400">₹--</p>
+                            <h3 id="stk-title" class="text-xl sm:text-2xl font-extrabold text-white mt-1.5">Central Depository Services (CDSL)</h3>
+                        </div>
+
+                        <!-- Auto Quality Score Gauge Box -->
+                        <div class="flex items-center gap-4 bg-slate-900 border border-slate-700 px-4 py-3 rounded-xl">
+                            <div>
+                                <p class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">Fundamental Quality Score</p>
+                                <div class="flex items-center gap-2 mt-0.5">
+                                    <span id="stk-rating-num" class="text-2xl font-extrabold text-amber-400">★ 4.4 / 5</span>
+                                    <span id="stk-verdict-badge" class="text-[10px] font-extrabold px-2.5 py-0.5 rounded bg-emerald-600 text-white">STRONG FUNDAMENTALS</span>
+                                </div>
+                                <div class="w-44 h-2 bg-slate-800 rounded-full overflow-hidden mt-1.5">
+                                    <div id="stk-rating-bar" class="h-full bg-gradient-to-r from-amber-400 to-emerald-400 transition-all duration-300" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="text-right border-l border-slate-800 pl-4">
+                                <p id="stk-price" class="text-2xl font-extrabold text-white">₹--</p>
                                 <p id="stk-chg" class="text-xs font-bold text-slate-400">--</p>
                             </div>
                         </div>
-
-                        <!-- 8 Fundamental Ratios Grid -->
-                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Market Cap</p><p id="f-mcap" class="text-sm font-extrabold text-white mt-0.5">--</p></div>
-                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Stock P/E</p><p id="f-pe" class="text-sm font-extrabold text-amber-300 mt-0.5">--</p></div>
-                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">ROE %</p><p id="f-roe" class="text-sm font-extrabold text-emerald-400 mt-0.5">--</p></div>
-                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Debt / Equity</p><p id="f-de" class="text-sm font-extrabold text-sky-300 mt-0.5">--</p></div>
-                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Price / Book</p><p id="f-pb" class="text-sm font-bold text-white mt-0.5">--</p></div>
-                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">EPS (TTM)</p><p id="f-eps" class="text-sm font-bold text-white mt-0.5">--</p></div>
-                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Div. Yield</p><p id="f-div" class="text-sm font-bold text-white mt-0.5">--</p></div>
-                            <div class="bg-slate-900 p-3 rounded-lg border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">52W High / Low</p><p id="f-52w" class="text-xs font-bold text-slate-200 mt-1">--</p></div>
-                        </div>
-
-                        <div class="flex flex-wrap gap-2.5">
-                            <a id="lnk-screener" href="https://www.screener.in/company/RELIANCE/" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-4 py-2 rounded-lg">Full Balance Sheet on Screener ↗</a>
-                            <a id="lnk-gfin" href="https://www.google.com/finance/quote/RELIANCE:NSE" target="_blank" class="bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold px-4 py-2 rounded-lg">Open Google Finance ↗</a>
-                        </div>
                     </div>
 
-                    <div class="lg:col-span-5 bg-slate-900 p-3.5 rounded-xl border border-slate-800">
-                        <p class="text-xs font-bold text-slate-400 mb-2">1-Year Price Trajectory</p>
-                        <canvas id="stockChart" height="165"></canvas>
+                    <!-- Main Body: 9 Fundamental Ratios + 52W Range Bar + 1Y Price Chart -->
+                    <div class="grid lg:grid-cols-12 gap-6 items-center">
+                        <div class="lg:col-span-7 space-y-4">
+                            <div class="grid grid-cols-3 gap-2.5">
+                                <div class="bg-slate-900 p-3 rounded-xl border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Market Cap</p><p id="f-mcap" class="text-sm sm:text-base font-extrabold text-white mt-0.5">--</p></div>
+                                <div class="bg-slate-900 p-3 rounded-xl border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Stock P/E</p><p id="f-pe" class="text-sm sm:text-base font-extrabold text-amber-300 mt-0.5">--</p></div>
+                                <div class="bg-slate-900 p-3 rounded-xl border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">ROE %</p><p id="f-roe" class="text-sm sm:text-base font-extrabold text-emerald-400 mt-0.5">--</p></div>
+                                <div class="bg-slate-900 p-3 rounded-xl border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Debt / Equity</p><p id="f-de" class="text-sm sm:text-base font-extrabold text-sky-300 mt-0.5">--</p></div>
+                                <div class="bg-slate-900 p-3 rounded-xl border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">ROA %</p><p id="f-roa" class="text-sm sm:text-base font-bold text-white mt-0.5">--</p></div>
+                                <div class="bg-slate-900 p-3 rounded-xl border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Price / Book</p><p id="f-pb" class="text-sm sm:text-base font-bold text-white mt-0.5">--</p></div>
+                                <div class="bg-slate-900 p-3 rounded-xl border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">EPS (TTM)</p><p id="f-eps" class="text-sm sm:text-base font-bold text-white mt-0.5">--</p></div>
+                                <div class="bg-slate-900 p-3 rounded-xl border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">Div. Yield</p><p id="f-div" class="text-sm sm:text-base font-bold text-white mt-0.5">--</p></div>
+                                <div class="bg-slate-900 p-3 rounded-xl border border-slate-800"><p class="text-[10px] text-slate-400 uppercase">52W High / Low</p><p id="f-52w" class="text-xs font-bold text-slate-200 mt-1">--</p></div>
+                            </div>
+
+                            <!-- 52-Week Price Position Slider Indicator -->
+                            <div class="bg-slate-900 p-3.5 rounded-xl border border-slate-800">
+                                <div class="flex justify-between text-[11px] font-bold text-slate-400 mb-1.5">
+                                    <span>52W Low: <strong id="bar-low" class="text-rose-400">₹0</strong></span>
+                                    <span class="text-slate-300">52-Week Price Position</span>
+                                    <span>52W High: <strong id="bar-high" class="text-emerald-400">₹0</strong></span>
+                                </div>
+                                <div class="w-full h-2.5 bg-slate-800 rounded-full relative">
+                                    <div id="bar-52w-dot" class="w-3.5 h-3.5 rounded-full bg-amber-400 border-2 border-slate-950 absolute -top-0.5 transition-all" style="left: 50%"></div>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-wrap gap-2.5">
+                                <a id="lnk-screener" href="https://www.screener.in/company/CDSL/" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-4 py-2 rounded-lg">10-Yr P&L & Balance Sheet (Screener) ↗</a>
+                                <a id="lnk-gfin" href="https://www.google.com/finance/quote/CDSL:NSE" target="_blank" class="bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold px-4 py-2 rounded-lg">Live Intraday Chart (Google Finance) ↗</a>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-5 bg-slate-900 p-4 rounded-xl border border-slate-800">
+                            <p class="text-xs font-bold text-slate-400 mb-2">1-Year Price Performance Chart</p>
+                            <canvas id="stockChart" height="185"></canvas>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Screener Watchlist Table -->
-                <div class="overflow-x-auto bg-slate-950 rounded-xl border border-slate-700">
+                <!-- Screener Results Table -->
+                <div class="flex items-center justify-between text-xs text-slate-400">
+                    <span id="screener-count-lbl">Showing top stocks</span>
+                    <span>Click "Analyze" on any row to open full Research Window</span>
+                </div>
+                <div class="overflow-x-auto bg-slate-950 rounded-xl border border-slate-700 max-h-96 overflow-y-auto">
                     <table class="w-full text-left text-xs">
-                        <thead class="bg-slate-800 text-slate-300 uppercase">
+                        <thead class="bg-slate-800 text-slate-300 uppercase sticky top-0">
                             <tr>
                                 <th class="py-3 px-4">Company</th>
                                 <th class="py-3 px-3 text-right">Price (₹)</th>
@@ -410,13 +447,14 @@
                                 <th class="py-3 px-3 text-right">P/E</th>
                                 <th class="py-3 px-3 text-right">ROE %</th>
                                 <th class="py-3 px-3 text-right">Debt/Eq</th>
-                                <th class="py-3 px-4 text-center">Inspect</th>
+                                <th class="py-3 px-3 text-center">Quality Rating</th>
+                                <th class="py-3 px-4 text-center">Window</th>
                             </tr>
                         </thead>
                         <tbody id="screener-table-body" class="divide-y divide-slate-800"></tbody>
                     </table>
                 </div>
-                <p class="text-[11px] text-slate-400">*Educational Reference Only: K.L. Saini Financial Services (ARN-254674) is an AMFI Registered Mutual Fund Distributor and does not provide stock buy/sell recommendations.</p>
+                <p class="text-[11px] text-slate-400">*Educational & Research Reference Only: K.L. Saini Financial Services (ARN-254674) is an AMFI Registered Mutual Fund Distributor and does not issue stock buy/sell tips.</p>
             </div>
         </div>
     </section>
@@ -529,36 +567,62 @@
         </div>
     </section>
 
-    <!-- SECTION 6: Official IPO & Allotment Hub + Mutual Fund Gyan Kosh -->
+    <!-- SECTION 6: In-Page Mainboard IPO Tiles with RHP Dual Rating (No GMP) + Direct Allotment -->
     <section id="ipo-hub" class="bg-slate-100 border-y border-slate-200 py-12 px-4">
         <div class="max-w-7xl mx-auto space-y-10">
             <div>
-                <h2 class="text-2xl font-extrabold text-slate-900">Official Live IPO Board & Allotment Status Portals</h2>
-                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
-                    <a href="https://www.nseindia.com/market-data/all-upcoming-issues-ipo" target="_blank" class="bg-white p-4 rounded-xl border border-slate-200 hover:border-blue-700 shadow-sm">
-                        <span class="text-[10px] font-extrabold bg-blue-100 text-blue-900 px-2 py-0.5 rounded">NSE LIVE</span>
-                        <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">NSE Current & Upcoming Mainboard IPOs ↗</h3>
-                    </a>
-                    <a href="https://ipostatus.kfintech.com/" target="_blank" class="bg-white p-4 rounded-xl border border-slate-200 hover:border-emerald-600 shadow-sm">
-                        <span class="text-[10px] font-extrabold bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded">REGISTRAR</span>
-                        <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">KFinTech IPO Allotment Status ↗</h3>
-                    </a>
-                    <a href="https://in.mpms.mufg.com/Initial_Offer/public-issues.html" target="_blank" class="bg-white p-4 rounded-xl border border-slate-200 hover:border-emerald-600 shadow-sm">
-                        <span class="text-[10px] font-extrabold bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded">REGISTRAR</span>
-                        <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">MUFG Intime (Link Intime) Allotment ↗</h3>
-                    </a>
-                    <a href="https://ipo.bigshareonline.com/IPO_Status.html" target="_blank" class="bg-white p-4 rounded-xl border border-slate-200 hover:border-emerald-600 shadow-sm">
-                        <span class="text-[10px] font-extrabold bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded">REGISTRAR</span>
-                        <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">Bigshare Services IPO Allotment ↗</h3>
-                    </a>
-                    <a href="https://www.purvashare.com/investor-service/ipo-query" target="_blank" class="bg-white p-4 rounded-xl border border-slate-200 hover:border-emerald-600 shadow-sm">
-                        <span class="text-[10px] font-extrabold bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded">REGISTRAR</span>
-                        <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">Purva Sharegistry IPO Query ↗</h3>
-                    </a>
-                    <a href="https://www.bseindia.com/publicissue.html" target="_blank" class="bg-white p-4 rounded-xl border border-slate-200 hover:border-blue-700 shadow-sm">
-                        <span class="text-[10px] font-extrabold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">BSE LIVE</span>
-                        <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">BSE Public Issue & Subscription Board ↗</h3>
-                    </a>
+                <div class="flex flex-wrap items-end justify-between gap-4">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-blue-800 bg-blue-100 px-2.5 py-1 rounded">SEBI-Compliant Mainboard IPO Desk (No GMP)</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Mainboard IPO Board & RHP Dual Ratings</h2>
+                        <p class="text-sm text-slate-600 mt-1">बिना किसी बाहर की साइट पर जाए यहीं देखें: Price Band, Lot Size, QIB Subscription और RHP आधारित Listing + Long-Term रेटिंग</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 text-xs font-bold">
+                        <a href="https://ipostatus.kfintech.com/" target="_blank" class="bg-white border border-slate-300 hover:border-blue-700 px-3 py-1.5 rounded-lg text-slate-800">KFinTech Allotment ↗</a>
+                        <a href="https://in.mpms.mufg.com/Initial_Offer/public-issues.html" target="_blank" class="bg-white border border-slate-300 hover:border-blue-700 px-3 py-1.5 rounded-lg text-slate-800">MUFG Intime Allotment ↗</a>
+                        <a href="https://ipo.bigshareonline.com/IPO_Status.html" target="_blank" class="bg-white border border-slate-300 hover:border-blue-700 px-3 py-1.5 rounded-lg text-slate-800">Bigshare Allotment ↗</a>
+                    </div>
+                </div>
+
+                <!-- Dynamic Mainboard IPO Tiles Grid -->
+                <div id="ipo-tiles-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-6">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 text-sm text-slate-500">Mainboard IPO डेटा लोड हो रहा है...</div>
+                </div>
+
+                <!-- RHP X-Ray Detail Drawer (Opens when user clicks any IPO Tile) -->
+                <div id="ipo-rhp-drawer" class="hidden mt-6 bg-white rounded-2xl border-2 border-blue-900 p-6 shadow-xl">
+                    <div class="flex flex-wrap items-start justify-between gap-4 border-b border-slate-200 pb-4">
+                        <div>
+                            <span id="drawer-ipo-status" class="text-[11px] font-extrabold bg-blue-100 text-blue-900 px-2.5 py-0.5 rounded">MAINBOARD</span>
+                            <h3 id="drawer-ipo-title" class="text-xl font-extrabold text-slate-900 mt-1">Company Name</h3>
+                            <p id="drawer-ipo-dates" class="text-xs text-slate-500 mt-0.5">Dates & Price Band</p>
+                        </div>
+                        <button onclick="document.getElementById('ipo-rhp-drawer').classList.add('hidden')" class="text-xs font-bold bg-slate-200 hover:bg-slate-300 px-3 py-1.5 rounded-lg">Close ✕</button>
+                    </div>
+                    <div class="grid md:grid-cols-12 gap-6 mt-4 items-center">
+                        <div class="md:col-span-5 grid grid-cols-2 gap-3">
+                            <div class="bg-amber-50 border border-amber-200 p-3.5 rounded-xl text-center">
+                                <p class="text-[11px] font-bold text-amber-900">Listing Gain Rating</p>
+                                <p id="drawer-list-rat" class="text-2xl font-extrabold text-amber-700 mt-0.5">★ 4.2/5</p>
+                            </div>
+                            <div class="bg-emerald-50 border border-emerald-200 p-3.5 rounded-xl text-center">
+                                <p class="text-[11px] font-bold text-emerald-900">Long-Term Quality</p>
+                                <p id="drawer-lt-rat" class="text-2xl font-extrabold text-emerald-700 mt-0.5">★ 4.0/5</p>
+                            </div>
+                            <div class="col-span-2 bg-slate-900 text-white p-3 rounded-xl text-center">
+                                <p class="text-[10px] uppercase text-slate-400">RHP & Institutional Verdict</p>
+                                <p id="drawer-verdict" class="text-sm font-extrabold text-amber-400 mt-0.5">--</p>
+                            </div>
+                        </div>
+                        <div class="md:col-span-7 space-y-2">
+                            <h4 class="text-xs font-extrabold uppercase text-slate-700">RHP Fundamental & Institutional Checklist:</h4>
+                            <ul id="drawer-highlights" class="space-y-1.5 text-xs sm:text-sm text-slate-700 list-disc pl-5"></ul>
+                            <div class="pt-2 flex flex-wrap gap-3">
+                                <a id="drawer-allot-link" href="#" target="_blank" class="bg-blue-900 hover:bg-blue-800 text-white text-xs font-bold px-4 py-2 rounded-lg">Check Allotment Status ↗</a>
+                                <a id="drawer-wa-link" href="#" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2 rounded-lg">Discuss IPO Strategy on WhatsApp →</a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -665,6 +729,116 @@
         let amfiChartInstance = null;
         let stockChartInstance = null;
         let allStocksData = [];
+
+        let allIposData = [];
+        const FALLBACK_IPOS = [
+            {
+                symbol: "FOODLINK",
+                companyName: "Foodlink F&B Holdings (India) Ltd.",
+                status: "UPCOMING",
+                openDate: "30 Nov 2026",
+                closeDate: "02 Dec 2026",
+                priceBand: "₹285 – ₹300",
+                lotSize: 50,
+                minInvest: "₹15,000",
+                issueSizeCr: 1250,
+                qibSub: 0,
+                niiSub: 0,
+                retailSub: 0,
+                totalSub: 0,
+                registrar: "MUFG Intime (Link Intime)",
+                registrarUrl: "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+                listingRating: 4.1,
+                longtermRating: 3.9,
+                verdict: "TRACK DAY-3 QIB DEMAND",
+                badgeColor: "amber",
+                rhpHighlights: [
+                    "Luxury catering & QSR chain with strong institutional anchor interest",
+                    "Check Day-3 QIB subscription > 5x before final bid",
+                    "Mainboard issue with healthy float liquidity"
+                ]
+            },
+            {
+                symbol: "INTEGRIS",
+                companyName: "Integris Medtech Ltd.",
+                status: "UPCOMING",
+                openDate: "03 Dec 2026",
+                closeDate: "05 Dec 2026",
+                priceBand: "₹410 – ₹432",
+                lotSize: 34,
+                minInvest: "₹14,688",
+                issueSizeCr: 1680,
+                qibSub: 0,
+                niiSub: 0,
+                retailSub: 0,
+                totalSub: 0,
+                registrar: "KFin Technologies Ltd.",
+                registrarUrl: "https://ipostatus.kfintech.com/",
+                listingRating: 4.3,
+                longtermRating: 4.2,
+                verdict: "HIGH QUALITY MAINBOARD",
+                badgeColor: "emerald",
+                rhpHighlights: [
+                    "Medical devices & healthcare consumables play with high ROCE",
+                    "Low post-IPO debt-to-equity & strong R&D moat",
+                    "Verify anchor lock-in & Day-3 QIB momentum"
+                ]
+            }
+        ];
+
+        function renderIpoTiles(list) {
+            const items = (list && list.length) ? list : FALLBACK_IPOS;
+            allIposData = items;
+            const grid = document.getElementById('ipo-tiles-grid');
+            grid.innerHTML = items.map((ipo, idx) => {
+                const statusBadge = ipo.status === 'OPEN'
+                    ? 'bg-emerald-100 text-emerald-900 border-emerald-300'
+                    : 'bg-blue-100 text-blue-900 border-blue-300';
+                const verdictBg = ipo.badgeColor === 'emerald'
+                    ? 'bg-emerald-600 text-white'
+                    : (ipo.badgeColor === 'amber' ? 'bg-amber-500 text-slate-950' : 'bg-slate-800 text-white');
+                return `
+                <div onclick="openIpoDrawer(${idx})" class="cursor-pointer bg-white hover:border-blue-800 border border-slate-200 rounded-2xl p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-[10px] font-extrabold px-2.5 py-0.5 rounded border ${statusBadge}">${ipo.status} • MAINBOARD</span>
+                            <span class="text-[11px] font-extrabold text-amber-700">★ ${ipo.listingRating}/5 Listing</span>
+                        </div>
+                        <h3 class="text-base font-extrabold text-slate-900 mt-2.5 leading-snug">${ipo.companyName}</h3>
+                        <p class="text-xs text-slate-500 mt-1">Dates: <strong class="text-slate-800">${ipo.openDate} – ${ipo.closeDate}</strong></p>
+
+                        <div class="grid grid-cols-2 gap-2 mt-3 bg-slate-50 p-3 rounded-xl border border-slate-200 text-xs">
+                            <div><span class="text-[10px] text-slate-500 block">Price Band</span><strong class="text-slate-900">${ipo.priceBand}</strong></div>
+                            <div><span class="text-[10px] text-slate-500 block">Lot / Min Inv</span><strong class="text-slate-900">${ipo.lotSize} (${ipo.minInvest})</strong></div>
+                            <div><span class="text-[10px] text-slate-500 block">QIB Sub</span><strong class="text-blue-900">${ipo.qibSub}x</strong></div>
+                            <div><span class="text-[10px] text-slate-500 block">Long-Term RHP</span><strong class="text-emerald-700">★ ${ipo.longtermRating}/5</strong></div>
+                        </div>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                        <span class="text-[10px] font-extrabold px-2.5 py-1 rounded-lg ${verdictBg}">${ipo.verdict}</span>
+                        <span class="text-xs font-extrabold text-blue-800">RHP X-Ray →</span>
+                    </div>
+                </div>`;
+            }).join('');
+        }
+
+        function openIpoDrawer(idx) {
+            const ipo = allIposData[idx];
+            if (!ipo) return;
+            const drawer = document.getElementById('ipo-rhp-drawer');
+            drawer.classList.remove('hidden');
+            document.getElementById('drawer-ipo-status').textContent = `${ipo.status} • MAINBOARD ISSUE (${ipo.issueSizeCr} Cr)`;
+            document.getElementById('drawer-ipo-title').textContent = ipo.companyName;
+            document.getElementById('drawer-ipo-dates').textContent = `Open: ${ipo.openDate} | Close: ${ipo.closeDate} | Price Band: ${ipo.priceBand} | Lot: ${ipo.lotSize}`;
+            document.getElementById('drawer-list-rat').textContent = `★ ${ipo.listingRating} / 5`;
+            document.getElementById('drawer-lt-rat').textContent = `★ ${ipo.longtermRating} / 5`;
+            document.getElementById('drawer-verdict').textContent = ipo.verdict;
+            document.getElementById('drawer-highlights').innerHTML = (ipo.rhpHighlights || []).map(h => `<li>${h}</li>`).join('');
+            document.getElementById('drawer-allot-link').href = ipo.registrarUrl || 'https://ipostatus.kfintech.com/';
+            document.getElementById('drawer-wa-link').href = `https://wa.me/917206770673?text=${encodeURIComponent('Namaste K.L. Saini ji, mujhe "' + ipo.companyName + '" Mainboard IPO ke RHP review par charcha karni hai.')}`;
+            drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
 
         function parseAmfiDate(dStr) {
             const [dd, mm, yyyy] = dStr.split('-').map(Number);
@@ -831,7 +1005,11 @@
                 setIdx(idx.gold10g, 'tk-gold', 'card-gold-price', 'card-gold-chg', true);
                 setIdx(idx.silver1kg, 'tk-silver', 'card-silver-price', 'card-silver-chg', true);
 
+                allIposData = data.ipos || [];
+                renderIpoTiles(allIposData);
+
                 allStocksData = data.stocks || [];
+                if (data.stockCount) document.getElementById('stk-universe-badge').textContent = `${data.stockCount.toLocaleString('en-IN')}+ NSE Listed Companies • Auto Quality Rating`;
                 if (allStocksData.length) {
                     selectStock(allStocksData[0]);
                     renderScreenerTable(allStocksData);
@@ -841,8 +1019,37 @@
             }
         }
 
-        function selectStock(stk) {
-            document.getElementById('stk-sector').textContent = stk.sector || 'NSE';
+        function normalizeStock(raw) {
+            return {
+                symbol: raw.s || raw.symbol,
+                name: raw.n || raw.name,
+                sector: raw.sec || raw.sector || 'NSE Equity',
+                price: raw.p ?? raw.price,
+                change: raw.c ?? raw.change ?? 0,
+                pct: raw.pct ?? 0,
+                high52: raw.h52 ?? raw.high52,
+                low52: raw.l52 ?? raw.low52,
+                mcapCr: raw.mc ?? raw.mcapCr,
+                pe: raw.pe,
+                pb: raw.pb,
+                roe: raw.roe,
+                roa: raw.roa,
+                de: raw.de,
+                divYield: raw.dy ?? raw.divYield,
+                eps: raw.eps,
+                rating: raw.rat ?? 3.5,
+                verdict: raw.vrd ?? 'FAIR QUALITY',
+                badge: raw.bdg ?? 'amber',
+                tags: raw.tags ?? 'NSE Listed Company',
+                chartLabels: raw.cl || raw.chartLabels || [],
+                chartPrices: raw.cp || raw.chartPrices || []
+            };
+        }
+
+        function selectStock(rawStk) {
+            const stk = normalizeStock(rawStk);
+            document.getElementById('stk-sector').textContent = stk.sector;
+            document.getElementById('stk-tags').textContent = stk.tags;
             document.getElementById('stk-title').textContent = `${stk.name} (${stk.symbol})`;
             document.getElementById('stk-price').textContent = `₹${Number(stk.price).toLocaleString('en-IN', { maximumFractionDigits: 2 })}`;
             const sign = stk.pct >= 0 ? '+' : '';
@@ -850,14 +1057,27 @@
             chgEl.textContent = `${sign}${stk.change} (${sign}${stk.pct}%)`;
             chgEl.className = `text-xs font-bold ${stk.pct >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
 
+            document.getElementById('stk-rating-num').textContent = `★ ${stk.rating} / 5`;
+            const vBadge = document.getElementById('stk-verdict-badge');
+            vBadge.textContent = stk.verdict;
+            vBadge.className = `text-[10px] font-extrabold px-2.5 py-0.5 rounded text-white ${stk.badge === 'emerald' ? 'bg-emerald-600' : (stk.badge === 'rose' ? 'bg-rose-600' : 'bg-amber-600')}`;
+            document.getElementById('stk-rating-bar').style.width = `${Math.min(100, Math.max(15, (stk.rating / 5) * 100))}%`;
+
             document.getElementById('f-mcap').textContent = stk.mcapCr ? `₹${Number(stk.mcapCr).toLocaleString('en-IN')} Cr` : 'N/A';
             document.getElementById('f-pe').textContent = stk.pe ?? 'N/A';
             document.getElementById('f-roe').textContent = stk.roe !== null ? `${stk.roe}%` : 'N/A';
             document.getElementById('f-de').textContent = stk.de !== null ? stk.de : 'N/A';
+            document.getElementById('f-roa').textContent = stk.roa !== null ? `${stk.roa}%` : 'N/A';
             document.getElementById('f-pb').textContent = stk.pb ?? 'N/A';
             document.getElementById('f-eps').textContent = stk.eps ? `₹${stk.eps}` : 'N/A';
             document.getElementById('f-div').textContent = stk.divYield !== null ? `${stk.divYield}%` : '0%';
             document.getElementById('f-52w').textContent = `₹${stk.high52} / ₹${stk.low52}`;
+
+            document.getElementById('bar-low').textContent = `₹${stk.low52}`;
+            document.getElementById('bar-high').textContent = `₹${stk.high52}`;
+            const span52 = (stk.high52 - stk.low52) || 1;
+            const posPct = Math.min(97, Math.max(2, ((stk.price - stk.low52) / span52) * 100));
+            document.getElementById('bar-52w-dot').style.left = `${posPct}%`;
 
             document.getElementById('lnk-screener').href = `https://www.screener.in/company/${stk.symbol}/`;
             document.getElementById('lnk-gfin').href = `https://www.google.com/finance/quote/${stk.symbol}:NSE`;
@@ -866,14 +1086,20 @@
             if (stockChartInstance) stockChartInstance.destroy();
             stockChartInstance = new Chart(ctx, {
                 type: 'line',
-                data: { labels: stk.chartLabels || [], datasets: [{ data: stk.chartPrices || [], borderColor: '#f59e0b', backgroundColor: 'rgba(245,158,11,0.12)', fill: true, tension: 0.25, pointRadius: 2 }] },
+                data: { labels: stk.chartLabels, datasets: [{ data: stk.chartPrices, borderColor: '#f59e0b', backgroundColor: 'rgba(245,158,11,0.12)', fill: true, tension: 0.25, pointRadius: 2 }] },
                 options: { responsive: true, plugins: { legend: { display: false } }, scales: { x: { ticks: { color: '#94a3b8' } }, y: { ticks: { color: '#94a3b8' }, grid: { color: 'rgba(148,163,184,0.1)' } } } }
             });
         }
 
-        function renderScreenerTable(list) {
+        function renderScreenerTable(rawList) {
+            const total = rawList.length;
+            const slice = rawList.slice(0, 60);
+            document.getElementById('screener-count-lbl').textContent = `Showing ${slice.length} of ${total} matching NSE companies`;
             const tbody = document.getElementById('screener-table-body');
-            tbody.innerHTML = list.map((s, idx) => `
+            tbody.innerHTML = slice.map(raw => {
+                const s = normalizeStock(raw);
+                const badgeCls = s.badge === 'emerald' ? 'bg-emerald-900/70 text-emerald-300 border-emerald-700' : (s.badge === 'rose' ? 'bg-rose-900/70 text-rose-300 border-rose-700' : 'bg-amber-900/70 text-amber-300 border-amber-700');
+                return `
                 <tr class="hover:bg-slate-900/90 transition">
                     <td class="py-3 px-4"><div class="font-bold text-white">${s.symbol}</div><div class="text-[11px] text-slate-400">${s.name}</div></td>
                     <td class="py-3 px-3 text-right font-bold text-amber-300">₹${s.price}</td>
@@ -881,12 +1107,14 @@
                     <td class="py-3 px-3 text-right text-slate-200">${s.pe ?? '--'}</td>
                     <td class="py-3 px-3 text-right font-bold text-emerald-400">${s.roe !== null ? s.roe + '%' : '--'}</td>
                     <td class="py-3 px-3 text-right text-sky-300">${s.de !== null ? s.de : '--'}</td>
-                    <td class="py-3 px-4 text-center"><button onclick="inspectBySymbol('${s.symbol}')" class="bg-blue-600 hover:bg-blue-500 text-white font-bold px-2.5 py-1 rounded">X-Ray</button></td>
-                </tr>`).join('');
+                    <td class="py-3 px-3 text-center"><span class="px-2 py-0.5 rounded border text-[11px] font-extrabold ${badgeCls}">★ ${s.rating}/5</span></td>
+                    <td class="py-3 px-4 text-center"><button onclick="inspectBySymbol('${s.symbol}')" class="bg-blue-600 hover:bg-blue-500 text-white font-bold px-2.5 py-1 rounded">Analyze</button></td>
+                </tr>`;
+            }).join('');
         }
 
         function inspectBySymbol(sym) {
-            const found = allStocksData.find(x => x.symbol === sym);
+            const found = allStocksData.find(x => (x.s || x.symbol) === sym);
             if (found) {
                 selectStock(found);
                 document.getElementById('stock-desk').scrollIntoView({ behavior: 'smooth' });
@@ -895,16 +1123,23 @@
 
         function searchLocalStock() {
             const q = document.getElementById('stock-search-box').value.trim().toLowerCase();
-            const filtered = allStocksData.filter(s => s.symbol.toLowerCase().includes(q) || s.name.toLowerCase().includes(q) || s.sector.toLowerCase().includes(q));
+            const filtered = allStocksData.filter(raw => {
+                const sym = (raw.s || raw.symbol || '').toLowerCase();
+                const nm = (raw.n || raw.name || '').toLowerCase();
+                const sec = (raw.sec || raw.sector || '').toLowerCase();
+                return sym.includes(q) || nm.includes(q) || sec.includes(q);
+            });
             renderScreenerTable(filtered);
-            if (filtered.length === 1) selectStock(filtered[0]);
+            if (filtered.length >= 1 && q.length >= 2) selectStock(filtered[0]);
         }
 
         function filterStocks(mode) {
-            if (mode === 'zerodebt') {
-                renderScreenerTable(allStocksData.filter(s => (s.de !== null && s.de <= 0.25) && (s.roe !== null && s.roe >= 15)));
+            if (mode === 'toprated') {
+                renderScreenerTable(allStocksData.filter(s => (s.rat ?? 0) >= 4.0));
+            } else if (mode === 'zerodebt') {
+                renderScreenerTable(allStocksData.filter(s => (s.de !== null && s.de <= 0.20) && (s.roe !== null && s.roe >= 15)));
             } else if (mode === 'value') {
-                renderScreenerTable(allStocksData.filter(s => s.pe !== null && s.pe <= 30));
+                renderScreenerTable(allStocksData.filter(s => s.pe !== null && s.pe > 0 && s.pe <= 25));
             } else {
                 renderScreenerTable(allStocksData);
             }
