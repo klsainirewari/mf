@@ -1,4 +1,4 @@
-name: Auto Update Indian Market & Stock Fundamentals
+name: Auto Update Indian Market, Mainboard IPOs & 1500+ Stocks
 
 on:
   schedule:
@@ -12,6 +12,7 @@ permissions:
 jobs:
   update-data:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -26,7 +27,7 @@ jobs:
           pip install --upgrade pip
           pip install yfinance pandas requests
 
-      - name: Fetch Live Indian Market, Gold/Silver & Stock Fundamentals
+      - name: Fetch Live Market, Mainboard IPOs & 1500+ NSE Stock Fundamentals
         run: python update_data.py
 
       - name: Commit and push updated JSON data
@@ -34,4 +35,4 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add market_data.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update market & stock fundamentals" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update market, IPOs & 1500+ stock fundamentals" && git push)
